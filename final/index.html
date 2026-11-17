@@ -1,0 +1,973 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>IDM241 Final</title>
+
+    <link rel="stylesheet" href="assets/styles/normalize.css">
+    <link rel="stylesheet" href="assets/styles/main.css">
+  </head>
+
+
+  <body>
+
+    <!-- ========================================
+         HEADER
+    ========================================= -->
+
+    <div class="header">
+
+      <h1>IDM 241: Final Description</h1>
+
+      <a
+        href="https://www.youtube.com/watch?v=NyPf5ipLFkU"
+        target="_blank"
+      >
+        <h2>Youtube</h2>
+      </a>
+
+    </div>
+
+
+    <!-- ========================================
+         DESCRIPTION
+    ========================================= -->
+
+    <div class="container_wrapper">
+
+
+      <!-- ========================================
+           TRIGGERS
+      ========================================= -->
+
+      <section class="section">
+
+        <h3>Triggers</h3>
+
+
+        <!-- SHARE BUTTON -->
+
+        <h4>Share Button</h4>
+
+        <ul>
+          <li>Hover ON</li>
+          <li>Hover OFF</li>
+          <li>Click ON</li>
+          <li>Click OFF</li>
+        </ul>
+
+
+        <!-- SAVE BUTTON -->
+
+        <h4>Save Button</h4>
+
+        <ul>
+          <li>Hover ON</li>
+          <li>Hover OFF</li>
+          <li>Click ON</li>
+          <li>Click OFF</li>
+        </ul>
+
+
+        <!-- MORE OPTIONS BUTTON -->
+
+        <h4>More Options Button</h4>
+
+        <ul>
+          <li>Hover ON</li>
+          <li>Hover OFF</li>
+          <li>Click ON</li>
+          <li>Click OFF</li>
+          <li>Click Download</li>
+          <li>Click Report</li>
+        </ul>
+
+      </section>
+
+
+
+      <!-- ========================================
+           RULES
+      ========================================= -->
+
+      <section class="section">
+
+        <h3>Rules</h3>
+
+
+        <!-- ========================================
+             SHARE BUTTON RULES
+        ========================================= -->
+
+        <h4>Share Button</h4>
+
+
+        <p>Hover ON</p>
+
+        <ul>
+
+          <li>
+            Cursor changes from arrow to pointer
+          </li>
+
+          <li>
+            Dialogue box fades in over the course of 0.5 seconds above the Share icon reading "Share"
+          </li>
+
+          <li>
+            Backdrop behind the Share icon goes from dark gray to light gray over the course of 0.5 seconds
+          </li>
+
+        </ul>
+
+
+        <p>Hover OFF</p>
+
+        <ul>
+
+          <li>
+            Cursor changes from pointer to arrow
+          </li>
+
+          <li>
+            Dialogue box fades out over the course of 0.3 seconds
+          </li>
+
+          <li>
+            Backdrop returns from light gray to dark gray over the course of 0.3 seconds
+          </li>
+
+        </ul>
+
+
+        <p>Click ON</p>
+
+        <ul>
+
+          <li>
+            Share icon switches from outline to filled with white over the course of 0.3 seconds
+          </li>
+
+          <li>
+            Share icon briefly increases in size by 20% then returns to original size over the course of 0.5 seconds
+          </li>
+
+          <li>
+            Background flashes from light gray to a lighter gray over the course of 0.1 seconds
+          </li>
+
+          <li>
+            Share menu fades in over the course of 0.5 seconds
+          </li>
+
+          <li>
+            Share menu appears as a dropdown beneath the Share button rather than as a modal over the page
+          </li>
+
+          <li>
+            Share menu displays the available sharing options and video link
+          </li>
+
+          <li>
+            Share button enters an active state and the Share menu remains open until Click OFF is initiated
+          </li>
+
+          <li>
+            If the Save or More Options button is currently active, its menu closes and its button returns to its default state before the Share menu opens
+          </li>
+
+          <li>
+            Share, Save, and More Options are mutually exclusive; only one button and its corresponding menu can be active at a time
+          </li>
+
+        </ul>
+
+
+        <p>Click OFF</p>
+
+        <ul>
+
+          <li>
+            Share icon reverts back to outlined state over the course of 0.3 seconds
+          </li>
+
+          <li>
+            Share icon briefly increases in size by 10% then returns to original size over the course of 0.5 seconds
+          </li>
+
+          <li>
+            Background flashes from light gray to a lighter gray over the course of 0.1 seconds
+          </li>
+
+          <li>
+            Share menu fades out over the course of 0.3 seconds
+          </li>
+
+          <li>
+            Share menu disappears
+          </li>
+
+          <li>
+            Share button leaves its active state and returns to its default state
+          </li>
+
+        </ul>
+
+
+
+        <!-- ========================================
+             SAVE BUTTON RULES
+        ========================================= -->
+
+        <h4>Save Button</h4>
+
+
+        <p>Hover ON</p>
+
+        <ul>
+
+          <li>
+            Cursor changes from arrow to pointer
+          </li>
+
+          <li>
+            Dialogue box fades in over the course of 0.5 seconds above the Save icon reading "Save"
+          </li>
+
+          <li>
+            Backdrop behind the Save icon goes from dark gray to light gray over the course of 0.5 seconds
+          </li>
+
+        </ul>
+
+
+        <p>Hover OFF</p>
+
+        <ul>
+
+          <li>
+            Cursor changes from pointer to arrow
+          </li>
+
+          <li>
+            Dialogue box fades out over the course of 0.3 seconds
+          </li>
+
+          <li>
+            Backdrop returns from light gray to dark gray over the course of 0.3 seconds
+          </li>
+
+        </ul>
+
+
+        <p>Click ON</p>
+
+        <ul>
+
+          <li>
+            Save icon switches from outline to filled with white over the course of 0.3 seconds
+          </li>
+
+          <li>
+            Save icon briefly increases in size by 20% then returns to original size over the course of 0.5 seconds
+          </li>
+
+          <li>
+            Background flashes from light gray to a lighter gray over the course of 0.1 seconds
+          </li>
+
+          <li>
+            Video is automatically saved to the user's "Watch Later" playlist
+          </li>
+
+          <li>
+            Save menu fades in over the course of 0.5 seconds
+          </li>
+
+          <li>
+            Save menu displays the user's available playlists in case the user wants to save the video to a playlist other than "Watch Later"
+          </li>
+
+          <li>
+            "Watch Later" is displayed as selected by default within the Save menu
+          </li>
+
+          <li>
+            Save button enters an active state and the Save menu remains open until Click OFF is initiated
+          </li>
+
+          <li>
+            If the Share or More Options button is currently active, its menu closes and its button returns to its default state before the Save menu opens
+          </li>
+
+          <li>
+            Share, Save, and More Options are mutually exclusive; only one button and its corresponding menu can be active at a time
+          </li>
+
+        </ul>
+
+
+        <p>Click OFF</p>
+
+        <ul>
+
+          <li>
+            Save icon reverts back to outlined state over the course of 0.3 seconds
+          </li>
+
+          <li>
+            Save icon briefly increases in size by 10% then returns to original size over the course of 0.5 seconds
+          </li>
+
+          <li>
+            Background flashes from light gray to a lighter gray over the course of 0.1 seconds
+          </li>
+
+          <li>
+            Save menu fades out over the course of 0.3 seconds
+          </li>
+
+          <li>
+            Save menu disappears
+          </li>
+
+          <li>
+            Save button leaves its active state and returns to its default state
+          </li>
+
+        </ul>
+
+
+
+        <!-- ========================================
+             MORE OPTIONS RULES
+        ========================================= -->
+
+        <h4>More Options Button</h4>
+
+
+        <p>Hover ON</p>
+
+        <ul>
+
+          <li>
+            Cursor changes from arrow to pointer
+          </li>
+
+          <li>
+            Dialogue box fades in over the course of 0.5 seconds above the three dots icon reading "More Options"
+          </li>
+
+          <li>
+            Backdrop behind the three dots icon goes from dark gray to light gray over the course of 0.5 seconds
+          </li>
+
+        </ul>
+
+
+        <p>Hover OFF</p>
+
+        <ul>
+
+          <li>
+            Cursor changes from pointer to arrow
+          </li>
+
+          <li>
+            Dialogue box fades out over the course of 0.3 seconds
+          </li>
+
+          <li>
+            Backdrop returns from light gray to dark gray over the course of 0.3 seconds
+          </li>
+
+        </ul>
+
+
+        <p>Click ON</p>
+
+        <ul>
+
+          <li>
+            Three hollow dots icon switches from outline to filled with white over the course of 0.3 seconds
+          </li>
+
+          <li>
+            Three dots icon briefly increases in size by 20% then returns to original size over the course of 0.5 seconds
+          </li>
+
+          <li>
+            Background flashes from light gray to a lighter gray over the course of 0.1 seconds
+          </li>
+
+          <li>
+            Dropdown menu containing "Download" and "Report" fades in beneath the three dots icon over the course of 0.5 seconds
+          </li>
+
+          <li>
+            Premium icon appears next to "Download" to indicate that the feature requires YouTube Premium
+          </li>
+
+          <li>
+            More Options dialogue box remains in its original position above the three dots icon while the dropdown menu is open
+          </li>
+
+          <li>
+            More Options button enters an active state and the dropdown menu remains open until Click OFF is initiated
+          </li>
+
+          <li>
+            If the Share or Save button is currently active, its menu closes and its button returns to its default state before the More Options menu opens
+          </li>
+
+          <li>
+            Share, Save, and More Options are mutually exclusive; only one button and its corresponding menu can be active at a time
+          </li>
+
+        </ul>
+
+
+        <p>Click OFF</p>
+
+        <ul>
+
+          <li>
+            Three dots icon reverts back to outlined state over the course of 0.3 seconds
+          </li>
+
+          <li>
+            Three dots icon briefly increases in size by 10% then returns to original size over the course of 0.5 seconds
+          </li>
+
+          <li>
+            Background flashes from light gray to a lighter gray over the course of 0.1 seconds
+          </li>
+
+          <li>
+            Dropdown menu containing "Download" and "Report" fades out over the course of 0.3 seconds
+          </li>
+
+          <li>
+            Dropdown menu disappears
+          </li>
+
+          <li>
+            More Options button leaves its active state and returns to its default state
+          </li>
+
+        </ul>
+
+
+        <p>Click Download</p>
+
+        <ul>
+
+          <li>
+            Download option background flashes from dark gray to light gray over the course of 0.1 seconds
+          </li>
+
+          <li>
+            More Options dropdown menu is replaced by a Download dropdown menu
+          </li>
+
+          <li>
+            Download dropdown menu fades in over the course of 0.5 seconds
+          </li>
+
+          <li>
+            Download interaction remains anchored beneath the More Options button rather than opening as a modal over the page
+          </li>
+
+          <li>
+            Download dropdown menu displays the available download options
+          </li>
+
+          <li>
+            Premium requirement remains visually indicated within the Download interaction
+          </li>
+
+          <li>
+            Download dropdown menu remains open until Click OFF is initiated
+          </li>
+
+        </ul>
+
+
+        <p>Click Report</p>
+
+        <ul>
+
+          <li>
+            Report option background flashes from dark gray to light gray over the course of 0.1 seconds
+          </li>
+
+          <li>
+            More Options dropdown menu is replaced by a Report dropdown menu
+          </li>
+
+          <li>
+            Report dropdown menu fades in over the course of 0.5 seconds
+          </li>
+
+          <li>
+            Report interaction remains anchored beneath the More Options button rather than opening as a modal over the page
+          </li>
+
+          <li>
+            Report dropdown menu displays the available reporting options
+          </li>
+
+          <li>
+            Report dropdown menu remains open until Click OFF is initiated
+          </li>
+
+        </ul>
+
+      </section>
+
+
+
+      <!-- ========================================
+           FEEDBACK
+      ========================================= -->
+
+      <section class="section">
+
+        <h3>Feedback</h3>
+
+
+        <!-- ========================================
+             SHARE BUTTON FEEDBACK
+        ========================================= -->
+
+        <h4>Share Button</h4>
+
+
+        <p>Hover ON</p>
+
+        <ul>
+
+          <li>
+            Cursor changes from arrow to pointer
+          </li>
+
+          <li>
+            Dialogue box fades in over the course of 0.5 seconds above the Share icon reading "Share"
+          </li>
+
+          <li>
+            Backdrop behind the Share icon goes from dark gray to light gray over the course of 0.5 seconds
+          </li>
+
+        </ul>
+
+
+        <p>Hover OFF</p>
+
+        <ul>
+
+          <li>
+            Cursor changes from pointer to arrow
+          </li>
+
+          <li>
+            Dialogue box fades out over the course of 0.3 seconds
+          </li>
+
+          <li>
+            Backdrop returns from light gray to dark gray over the course of 0.3 seconds
+          </li>
+
+        </ul>
+
+
+        <p>Click ON</p>
+
+        <ul>
+
+          <li>
+            Share icon switches from outline to filled with white over the course of 0.3 seconds
+          </li>
+
+          <li>
+            Share icon briefly increases in size by 20% then returns to original size over the course of 0.5 seconds
+          </li>
+
+          <li>
+            Background flashes from light gray to a lighter gray over the course of 0.1 seconds
+          </li>
+
+          <li>
+            Share menu fades in over the course of 0.5 seconds
+          </li>
+
+          <li>
+            Share menu appears as a dropdown beneath the Share button rather than as a modal over the page
+          </li>
+
+          <li>
+            Share menu displays the available sharing options and video link
+          </li>
+
+        </ul>
+
+
+        <p>Click OFF</p>
+
+        <ul>
+
+          <li>
+            Share icon reverts back to outlined state over the course of 0.3 seconds
+          </li>
+
+          <li>
+            Share icon briefly increases in size by 10% then returns to original size over the course of 0.5 seconds
+          </li>
+
+          <li>
+            Background flashes from light gray to a lighter gray over the course of 0.1 seconds
+          </li>
+
+          <li>
+            Share menu fades out over the course of 0.3 seconds
+          </li>
+
+          <li>
+            Share menu disappears
+          </li>
+
+        </ul>
+
+
+
+        <!-- ========================================
+             SAVE BUTTON FEEDBACK
+        ========================================= -->
+
+        <h4>Save Button</h4>
+
+
+        <p>Hover ON</p>
+
+        <ul>
+
+          <li>
+            Cursor changes from arrow to pointer
+          </li>
+
+          <li>
+            Dialogue box fades in over the course of 0.5 seconds above the Save icon reading "Save"
+          </li>
+
+          <li>
+            Backdrop behind the Save icon goes from dark gray to light gray over the course of 0.5 seconds
+          </li>
+
+        </ul>
+
+
+        <p>Hover OFF</p>
+
+        <ul>
+
+          <li>
+            Cursor changes from pointer to arrow
+          </li>
+
+          <li>
+            Dialogue box fades out over the course of 0.3 seconds
+          </li>
+
+          <li>
+            Backdrop returns from light gray to dark gray over the course of 0.3 seconds
+          </li>
+
+        </ul>
+
+
+        <p>Click ON</p>
+
+        <ul>
+
+          <li>
+            Save icon switches from outline to filled with white over the course of 0.3 seconds
+          </li>
+
+          <li>
+            Save icon briefly increases in size by 20% then returns to original size over the course of 0.5 seconds
+          </li>
+
+          <li>
+            Background flashes from light gray to a lighter gray over the course of 0.1 seconds
+          </li>
+
+          <li>
+            Save menu fades in over the course of 0.5 seconds
+          </li>
+
+          <li>
+            Save menu displays the user's available playlists in case the user wants to save the video to a playlist other than "Watch Later"
+          </li>
+
+          <li>
+            "Watch Later" is displayed as selected by default within the Save menu
+          </li>
+
+        </ul>
+
+
+        <p>Click OFF</p>
+
+        <ul>
+
+          <li>
+            Save icon reverts back to outlined state over the course of 0.3 seconds
+          </li>
+
+          <li>
+            Save icon briefly increases in size by 10% then returns to original size over the course of 0.5 seconds
+          </li>
+
+          <li>
+            Background flashes from light gray to a lighter gray over the course of 0.1 seconds
+          </li>
+
+          <li>
+            Save menu fades out over the course of 0.3 seconds
+          </li>
+
+          <li>
+            Save menu disappears
+          </li>
+
+        </ul>
+
+
+
+        <!-- ========================================
+             MORE OPTIONS FEEDBACK
+        ========================================= -->
+
+        <h4>More Options Button</h4>
+
+
+        <p>Hover ON</p>
+
+        <ul>
+
+          <li>
+            Cursor changes from arrow to pointer
+          </li>
+
+          <li>
+            Dialogue box fades in over the course of 0.5 seconds above the three dots icon reading "More Options"
+          </li>
+
+          <li>
+            Backdrop behind the three dots icon goes from dark gray to light gray over the course of 0.5 seconds
+          </li>
+
+        </ul>
+
+
+        <p>Hover OFF</p>
+
+        <ul>
+
+          <li>
+            Cursor changes from pointer to arrow
+          </li>
+
+          <li>
+            Dialogue box fades out over the course of 0.3 seconds
+          </li>
+
+          <li>
+            Backdrop returns from light gray to dark gray over the course of 0.3 seconds
+          </li>
+
+        </ul>
+
+
+        <p>Click ON</p>
+
+        <ul>
+
+          <li>
+            Three hollow dots icon switches from outline to filled with white over the course of 0.3 seconds
+          </li>
+
+          <li>
+            Three dots icon briefly increases in size by 20% then returns to original size over the course of 0.5 seconds
+          </li>
+
+          <li>
+            Background flashes from light gray to a lighter gray over the course of 0.1 seconds
+          </li>
+
+          <li>
+            Dropdown menu containing "Download" and "Report" fades in beneath the three dots icon over the course of 0.5 seconds
+          </li>
+
+          <li>
+            Premium icon appears next to "Download" to indicate that the feature requires YouTube Premium
+          </li>
+
+          <li>
+            More Options dialogue box remains in its original position above the three dots icon while the dropdown menu is open
+          </li>
+
+        </ul>
+
+
+        <p>Click OFF</p>
+
+        <ul>
+
+          <li>
+            Three dots icon reverts back to outlined state over the course of 0.3 seconds
+          </li>
+
+          <li>
+            Three dots icon briefly increases in size by 10% then returns to original size over the course of 0.5 seconds
+          </li>
+
+          <li>
+            Background flashes from light gray to a lighter gray over the course of 0.1 seconds
+          </li>
+
+          <li>
+            Dropdown menu containing "Download" and "Report" fades out over the course of 0.3 seconds
+          </li>
+
+          <li>
+            Dropdown menu disappears
+          </li>
+
+        </ul>
+
+
+        <p>Click Download</p>
+
+        <ul>
+
+          <li>
+            Download option background flashes from dark gray to light gray over the course of 0.1 seconds
+          </li>
+
+          <li>
+            More Options dropdown menu is replaced by a Download dropdown menu
+          </li>
+
+          <li>
+            Download dropdown menu fades in over the course of 0.5 seconds
+          </li>
+
+          <li>
+            Download interaction remains anchored beneath the More Options button rather than opening as a modal over the page
+          </li>
+
+          <li>
+            Download dropdown menu displays the available download options
+          </li>
+
+          <li>
+            Premium requirement remains visually indicated within the Download interaction
+          </li>
+
+        </ul>
+
+
+        <p>Click Report</p>
+
+        <ul>
+
+          <li>
+            Report option background flashes from dark gray to light gray over the course of 0.1 seconds
+          </li>
+
+          <li>
+            More Options dropdown menu is replaced by a Report dropdown menu
+          </li>
+
+          <li>
+            Report dropdown menu fades in over the course of 0.5 seconds
+          </li>
+
+          <li>
+            Report interaction remains anchored beneath the More Options button rather than opening as a modal over the page
+          </li>
+
+          <li>
+            Report dropdown menu displays the available reporting options
+          </li>
+
+        </ul>
+
+      </section>
+
+
+
+      <!-- ========================================
+           LOOPS AND MODES
+      ========================================= -->
+
+      <section class="section">
+
+        <h3>Loops and Modes</h3>
+
+
+        <h4>Share Button</h4>
+
+        <p>Loops</p>
+        <p>N/A</p>
+
+        <p>Modes</p>
+        <p>N/A</p>
+
+
+        <h4>Save Button</h4>
+
+        <p>Loops</p>
+        <p>N/A</p>
+
+        <p>Modes</p>
+        <p>N/A</p>
+
+
+        <h4>More Options Button</h4>
+
+        <p>Loops</p>
+        <p>N/A</p>
+
+        <p>Modes</p>
+        <p>N/A</p>
+
+      </section>
+
+    </div>
+
+
+
+    <!-- ========================================
+         FINAL VISUALIZATION
+         
+         Must be an actual finished visualization
+         showing cursor position before submission.
+    ========================================= -->
+
+    <div class="example">
+
+      <img
+        src="assets/images/final_description_example.png"
+        alt="Visualization of the Share, Save, and More Options complex microinteractions including cursor positions"
+      >
+
+    </div>
+
+  </body>
+
+</html>
