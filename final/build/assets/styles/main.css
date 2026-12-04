@@ -311,6 +311,7 @@ h2  {
     padding: 8px 0;
 }
 .playlist-option input  {
+    cursor: pointer;
     accent-color: #fff;
     width: 18px;
     height: 18px;
@@ -339,7 +340,7 @@ h2  {
     }
 }
 /* Fade in the replacement Download/Report submenu. */
-.menu-panel:not([hidden])  {
+.menu-panel.panel-enter  {
     animation: submenu-enter 0.5s ease both;
 }
 @keyframes submenu-enter  {
@@ -437,7 +438,7 @@ h2  {
     background: #e9e9e9;
     color: #161616;
     font-weight: 700;
-    cursor: pointer;
+    cursor: default;
     margin-top: 12px;
 }
 @media (prefers-reduced-motion: reduce)  {
@@ -532,4 +533,70 @@ h2  {
 .report-choices input:focus-visible {
     outline: 2px solid white;
     outline-offset: 3px;
+}
+
+/* Submenu transitions */
+.menu-panel.panel-exit {
+    animation: submenu-exit 0.5s ease both;
+    pointer-events: none;
+}
+@keyframes submenu-exit {
+    from { opacity: 1; }
+    to { opacity: 0; }
+}
+.menu-option.option-selected {
+    animation: option-flash 0.5s ease;
+}
+.premium-cta:disabled {
+    cursor: default;
+    opacity: 1;
+}
+.device-choice, .static-action, .static-rating {
+    cursor: default;
+}
+
+/* --------------------------------
+   SIMULTANEOUS MENU CROSSFADE
+-------------------------------- */
+
+.menu-panel.panel-exit {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    right: 12px;
+
+    pointer-events: none;
+
+    animation: submenu-exit 0.5s ease both;
+}
+
+.menu-panel.panel-enter {
+    animation: submenu-enter 0.5s ease both;
+}
+
+@keyframes submenu-enter {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes submenu-exit {
+    from {
+        opacity: 1;
+    }
+
+    to {
+        opacity: 0;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .menu-panel.panel-enter,
+    .menu-panel.panel-exit {
+        animation: none;
+    }
 }

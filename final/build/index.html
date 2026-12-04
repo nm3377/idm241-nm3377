@@ -1,1192 +1,1374 @@
 <!DOCTYPE html>
 <html lang="en">
- <head>
-  <meta charset="utf-8"/>
-  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-  <title>
-   IDM241 Final
-  </title>
-  <link href="assets/styles/normalize.css" rel="stylesheet"/>
-  <link href="assets/styles/main.css" rel="stylesheet"/>
- </head>
- <body>
-  <!-- ========================================
-         HEADER
-    ========================================= -->
-  <div class="header">
-   <h1>
-    IDM 241: Final Description
-   </h1>
-   <a href="https://www.youtube.com/watch?v=NyPf5ipLFkU" target="_blank">
-    <h2>
-     Youtube
-    </h2>
-   </a>
-  </div>
-  <!-- FINAL BUILD: only Share, Save, and More Options are interactive. -->
-  <div aria-label="YouTube action bar demonstration" class="interaction-demo">
-   <div aria-label="Non-interactive Like and Dislike examples" class="rating-controls">
-    <div class="static-rating">
-     <img alt="Like" src="assets/images/outline_thumb_up.png"/>
-     <span>
-      0
-     </span>
+  <head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>
+      IDM241 Final
+    </title>
+    <link href="assets/styles/normalize.css" rel="stylesheet"/>
+    <link href="assets/styles/main.css" rel="stylesheet"/>
+  </head>
+  <body>
+    <!-- ========================================
+                  HEADER
+        ========================================= -->
+    <div class="header">
+      <h1>
+        IDM 241: Final Description
+      </h1>
+      <a href="https://www.youtube.com/watch?v=NyPf5ipLFkU" target="_blank">
+        <h2>
+          Youtube
+        </h2>
+      </a>
     </div>
-    <span aria-hidden="true" class="rating-divider">
-    </span>
-    <div class="static-rating static-dislike">
-     <img alt="Dislike" src="assets/images/outline_thumb_down.png"/>
+    <!-- FINAL BUILD: only Share, Save, and More Options are interactive. -->
+    <div aria-label="YouTube action bar demonstration" class="interaction-demo">
+      <div aria-label="Non-interactive Like and Dislike examples" class="rating-controls">
+        <div class="static-rating">
+          <img alt="Like" src="assets/images/outline_thumb_up.png"/>
+          <span>
+            0
+          </span>
+        </div>
+        <span aria-hidden="true" class="rating-divider">
+        </span>
+        <div class="static-rating static-dislike">
+          <img alt="Dislike" src="assets/images/outline_thumb_down.png"/>
+        </div>
+      </div>
+      <div class="action-wrapper" data-action="share">
+        <button aria-controls="share-menu" aria-expanded="false" aria-label="Share" class="action-button" type="button">
+          <img alt="" class="action-icon outline-icon" src="assets/images/outline_share.png"/>
+          <img alt="" class="action-icon filled-icon" src="assets/images/full_share.png"/>
+        </button>
+        <span class="action-tooltip">
+          Share
+        </span>
+        <div aria-hidden="true" class="action-menu" id="share-menu">
+          <div class="menu-panel" data-panel="root">
+            <div class="menu-heading">
+              Share
+            </div>
+            <label class="menu-label" for="video-link">
+              Video link
+            </label>
+            <div class="link-row">
+              <input id="video-link" readonly="" type="text" value="https://www.youtube.com/watch?v=NyPf5ipLFkU"/>
+              <button id="copy-link" type="button">
+                Copy link
+              </button>
+            </div>
+            <button class="menu-option" data-open-panel="device" id="native-share" type="button">
+              Share via device
+            </button>
+            <p aria-live="polite" class="menu-message" id="share-message">
+              <span aria-live="polite" class="copy-confirmation">
+              </span>
+            </p>
+          </div>
+          <div class="menu-panel" data-panel="device" hidden="">
+            <button class="menu-back" type="button">
+              <span aria-hidden="true" class="back-arrow">
+                ←
+              </span>
+              <span>
+                Back
+              </span>
+            </button>
+            <div class="menu-heading">
+              Share via device
+            </div>
+            <div aria-label="Device sharing options" class="device-options">
+              <span class="device-choice">
+                Bluetooth
+              </span>
+              <span class="device-choice">
+                Nearby Share
+              </span>
+              <span class="device-choice">
+                Email
+              </span>
+              <span class="device-choice">
+                Messages
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div aria-label="Ask (non-interactive)" class="static-action">
+        <img alt="Ask" src="assets/images/outline_ask.png"/>
+      </div>
+      <div class="action-wrapper" data-action="save">
+        <button aria-controls="save-menu" aria-expanded="false" aria-label="Save" class="action-button" type="button">
+          <img alt="" class="action-icon outline-icon" src="assets/images/outline_save.png"/>
+          <img alt="" class="action-icon filled-icon" src="assets/images/full_save.png"/>
+        </button>
+        <span class="action-tooltip">
+          Save
+        </span>
+        <div aria-hidden="true" class="action-menu" id="save-menu">
+          <div class="menu-heading">
+            Save to playlist
+          </div>
+          <label class="playlist-option">
+            <input checked="" id="watch-later" type="checkbox"/>
+            Watch Later
+          </label>
+          <p class="menu-note">
+            Watch Later is selected automatically when Save opens.
+          </p>
+          <p class="menu-note">
+            Other playlists would appear here when connected to an account.
+          </p>
+        </div>
+      </div>
+      <div class="action-wrapper" data-action="options">
+        <button aria-controls="options-menu" aria-expanded="false" aria-label="More Options" class="action-button" type="button">
+          <img alt="" class="action-icon outline-icon" src="assets/images/outline_dots.png"/>
+          <img alt="" class="action-icon filled-icon" src="assets/images/full_dots.png"/>
+        </button>
+        <span class="action-tooltip">
+          More Options
+        </span>
+        <div aria-hidden="true" class="action-menu" id="options-menu">
+          <div class="menu-panel" data-panel="root">
+            <button class="menu-option" data-open-panel="download" type="button">
+              Download
+              <span aria-label="Requires YouTube Premium" class="premium-mark">
+                Premium
+              </span>
+            </button>
+            <button class="menu-option" data-open-panel="report" type="button">
+              Report
+            </button>
+          </div>
+          <div class="menu-panel" data-panel="download" hidden="">
+            <button class="menu-back" type="button">
+              <span aria-hidden="true" class="back-arrow">
+                ←
+              </span>
+              <span>
+                Back
+              </span>
+            </button>
+            <div class="menu-heading">
+              Download
+            </div>
+            <fieldset class="download-choices">
+              <legend>
+                Download quality
+              </legend>
+              <label>
+                <input name="quality" type="checkbox" value="720p"/>
+                720p
+              </label>
+              <label>
+                <input name="quality" type="checkbox" value="1080p"/>
+                1080p
+              </label>
+            </fieldset>
+            <button class="premium-cta" disabled="" type="button">
+              Try Premium for free
+            </button>
+            <p class="menu-note premium-note">
+              Requires YouTube Premium
+            </p>
+          </div>
+          <div class="menu-panel" data-panel="report" hidden="">
+            <button class="menu-back" type="button">
+              <span aria-hidden="true" class="back-arrow">
+                ←
+              </span>
+              <span>
+                Back
+              </span>
+            </button>
+            <div class="menu-heading">
+              Report
+            </div>
+            <fieldset class="report-choices">
+              <legend>
+                Reason for reporting
+              </legend>
+              <label>
+                <input name="report-reason" type="checkbox" value="Sexual content"/>
+                Sexual content
+              </label>
+              <label>
+                <input name="report-reason" type="checkbox" value="Violent or repulsive content"/>
+                Violent or repulsive content
+              </label>
+              <label>
+                <input name="report-reason" type="checkbox" value="Hateful or abusive content"/>
+                Hateful or abusive content
+              </label>
+              <label>
+                <input name="report-reason" type="checkbox" value="Harassment or bullying"/>
+                Harassment or bullying
+              </label>
+              <label>
+                <input name="report-reason" type="checkbox" value="Imminent physical harm"/>
+                Imminent physical harm
+              </label>
+              <label>
+                <input name="report-reason" type="checkbox" value="Harmful or dangerous acts"/>
+                Harmful or dangerous acts
+              </label>
+              <label>
+                <input name="report-reason" type="checkbox" value="Suicide, self-harm, or eating disorders"/>
+                Suicide, self-harm, or eating disorders
+              </label>
+              <label>
+                <input name="report-reason" type="checkbox" value="Misinformation"/>
+                Misinformation
+              </label>
+              <label>
+                <input name="report-reason" type="checkbox" value="Child abuse"/>
+                Child abuse
+              </label>
+              <label>
+                <input name="report-reason" type="checkbox" value="Promotes terrorism"/>
+                Promotes terrorism
+              </label>
+              <label>
+                <input name="report-reason" type="checkbox" value="Spam or misleading"/>
+                Spam or misleading
+              </label>
+              <label>
+                <input name="report-reason" type="checkbox" value="Legal issue"/>
+                Legal issue
+              </label>
+            </fieldset>
+          </div>
+        </div>
+      </div>
     </div>
-   </div>
-   <div class="action-wrapper" data-action="share">
-    <button aria-controls="share-menu" aria-expanded="false" aria-label="Share" class="action-button" type="button">
-     <img alt="" class="action-icon outline-icon" src="assets/images/outline_share.png"/>
-     <img alt="" class="action-icon filled-icon" src="assets/images/full_share.png"/>
-    </button>
-    <span class="action-tooltip">
-     Share
-    </span>
-    <div aria-hidden="true" class="action-menu" id="share-menu">
-     <div class="menu-panel" data-panel="root">
-      <div class="menu-heading">
-       Share
-      </div>
-      <label class="menu-label" for="video-link">
-       Video link
-      </label>
-      <div class="link-row">
-       <input id="video-link" readonly="" type="text" value="https://www.youtube.com/watch?v=NyPf5ipLFkU"/>
-       <button id="copy-link" type="button">
-        Copy link
-       </button>
-      </div>
-      <button class="menu-option" data-open-panel="device" id="native-share" type="button">
-       Share via device
-      </button>
-      <p aria-live="polite" class="menu-message" id="share-message">
-       <span aria-live="polite" class="copy-confirmation">
-       </span>
-      </p>
-     </div>
-     <div class="menu-panel" data-panel="device" hidden="">
-      <button class="menu-back" type="button">
-       <span aria-hidden="true" class="back-arrow">
-        ←
-       </span>
-       <span>
-        Back
-       </span>
-      </button>
-      <div class="menu-heading">
-       Share via device
-      </div>
-      <div aria-label="Device sharing options" class="device-options">
-       <span class="device-choice">
-        Bluetooth
-       </span>
-       <span class="device-choice">
-        Nearby Share
-       </span>
-       <span class="device-choice">
-        Email
-       </span>
-       <span class="device-choice">
-        Messages
-       </span>
-      </div>
-     </div>
+    <!-- ========================================
+                  DESCRIPTION
+        ========================================= -->
+    <div class="container_wrapper">
+      <!-- ========================================
+                                                TRIGGERS
+                            ========================================= -->
+      <section class="section">
+        <h3>
+          Triggers
+        </h3>
+        <!-- SHARE BUTTON -->
+        <h4>
+          Share Button
+        </h4>
+        <ul>
+          <li>
+            Hover ON
+          </li>
+          <li>
+            Hover OFF
+          </li>
+          <li>
+            Click ON
+          </li>
+          <li>
+            Click OFF
+          </li>
+          <li>
+            Click Outside
+          </li>
+          <li>
+            Click Share via Device
+          </li>
+          <li>
+            Click Copy Link
+          </li>
+          <li>
+            Hover Menu Controls
+          </li>
+          <li>
+            Click Back
+          </li>
+        </ul>
+        <!-- SAVE BUTTON -->
+        <h4>
+          Save Button
+        </h4>
+        <ul>
+          <li>
+            Hover ON
+          </li>
+          <li>
+            Hover OFF
+          </li>
+          <li>
+            Click ON
+          </li>
+          <li>
+            Click OFF
+          </li>
+          <li>
+            Click Outside
+          </li>
+          <li>
+            Hover Menu Controls
+          </li>
+        </ul>
+        <!-- MORE OPTIONS BUTTON -->
+        <h4>
+          More Options Button
+        </h4>
+        <ul>
+          <li>
+            Hover ON
+          </li>
+          <li>
+            Hover OFF
+          </li>
+          <li>
+            Click ON
+          </li>
+          <li>
+            Click OFF
+          </li>
+          <li>
+            Click Download
+          </li>
+          <li>
+            Click Report
+          </li>
+          <li>
+            Click Outside
+          </li>
+          <li>
+            Hover Menu Controls
+          </li>
+          <li>
+            Click Back
+          </li>
+        </ul>
+      </section>
+      <!-- ========================================
+                                                RULES
+                            ========================================= -->
+      <section class="section">
+        <h3>
+          Rules
+        </h3>
+        <!-- ========================================
+                                                        SHARE BUTTON RULES
+                                    ========================================= -->
+        <h4>
+          Share Button
+        </h4>
+        <p>
+          Hover ON
+        </p>
+        <ul>
+          <li>
+            Cursor changes from arrow to pointer
+          </li>
+          <li>
+            Dialogue box fades in over the course of 0.5 seconds above the Share icon reading "Share"
+          </li>
+          <li>
+            Backdrop behind the Share icon goes from dark gray to light gray over the course of 0.5 seconds
+          </li>
+        </ul>
+        <p>
+          Hover OFF
+        </p>
+        <ul>
+          <li>
+            Cursor changes from pointer to arrow
+          </li>
+          <li>
+            Dialogue box fades out over the course of 0.5 seconds
+          </li>
+          <li>
+            Backdrop returns from light gray to dark gray over the course of 0.5 seconds
+          </li>
+          <li>
+            Tooltip disappears when the cursor leaves the button hitbox, even if its dropdown remains open
+          </li>
+        </ul>
+        <p>
+          Click ON
+        </p>
+        <ul>
+          <li>
+            Share icon switches from outline to filled with white over the course of 0.5 seconds
+          </li>
+          <li>
+            Share icon briefly increases in size by 20% then returns to original size over the course of 0.5 seconds
+          </li>
+          <li>
+            Background flashes from light gray to a lighter gray over the course of 0.5 seconds
+          </li>
+          <li>
+            Share menu fades in over the course of 0.5 seconds
+          </li>
+          <li>
+            Share menu appears as a dropdown beneath the Share button rather than as a modal over the page
+          </li>
+          <li>
+            Share menu displays the available sharing options and video link
+          </li>
+          <li>
+            Share button enters an active state and the Share menu remains open until Click OFF is initiated
+          </li>
+          <li>
+            Share, Save, and More Options are mutually exclusive; only one menu is interactive at a time, even while both menus are briefly visible during the crossfade
+          </li>
+          <li>
+            If another button is currently active, its menu fades out and its button returns to its default state while the newly activated menu simultaneously fades in over the course of 0.5 seconds
+          </li>
+        </ul>
+        <p>
+          Click OFF
+        </p>
+        <ul>
+          <li>
+            Share icon reverts back to outlined state over the course of 0.5 seconds
+          </li>
+          <li>
+            Share icon briefly increases in size by 10% then returns to original size over the course of 0.5 seconds
+          </li>
+          <li>
+            Background flashes from light gray to a lighter gray over the course of 0.5 seconds
+          </li>
+          <li>
+            Share menu fades out over the course of 0.5 seconds
+          </li>
+          <li>
+            Share menu disappears
+          </li>
+          <li>
+            Share button leaves its active state and returns to its default state
+          </li>
+        </ul>
+        <!-- ========================================
+                                                        SAVE BUTTON RULES
+                                    ========================================= -->
+        <p>
+          Click Outside
+        </p>
+        <ul>
+          <li>
+            Clicking outside the three button hitboxes and their open dropdown menus initiates Click OFF for the currently active button
+          </li>
+          <li>
+            The active dropdown fades out over the course of 0.5 seconds and disappears
+          </li>
+          <li>
+            The active button returns to its outlined default state over the course of 0.5 seconds
+          </li>
+        </ul>
+        <p>
+          Click Share via Device
+        </p>
+        <ul>
+          <li>
+            Share via Device option background flashes from dark gray to light gray over the course of 0.5 seconds
+          </li>
+          <li>
+            Share dropdown fades out while the Share via Device dropdown simultaneously fades in over the course of 0.5 seconds
+          </li>
+          <li>
+            Share dropdown is replaced by a Share via Device dropdown
+          </li>
+          <li>
+            Share via Device dropdown remains anchored beneath the Share button
+          </li>
+          <li>
+            Share via Device dropdown displays Bluetooth, Nearby Share, Email, and Messages
+          </li>
+          <li>
+            Share via Device dropdown remains open until Click OFF or Click Back is initiated
+          </li>
+          <li>
+            The outgoing menu becomes non-interactive immediately while the incoming menu becomes interactive
+          </li>
+        </ul>
+        <p>
+          Click Copy Link
+        </p>
+        <ul>
+          <li>
+            Copy Link button is activated
+          </li>
+          <li>
+            A checkmark and the text "Link copied" appear with a brief bounce over the course of 0.5 seconds
+          </li>
+          <li>
+            The video URL is copied to the device clipboard
+          </li>
+        </ul>
+        <p>
+          Hover Menu Controls
+        </p>
+        <ul>
+          <li>
+            Cursor changes to pointer over interactive menu buttons and checkbox hitboxes, including their labels
+          </li>
+          <li>
+            Cursor remains an arrow over non-interactive display elements, including the Try Premium for free button and device sharing choices
+          </li>
+          <li>
+            Cursor returns to an arrow when leaving an interactive control for a non-interactive area
+          </li>
+        </ul>
+        <p>
+          Click Back
+        </p>
+        <ul>
+          <li>
+            The current submenu fades out while the original dropdown simultaneously fades in over the course of 0.5 seconds beneath the active button
+          </li>
+          <li>
+            The active button remains filled and its dropdown stays open
+          </li>
+          <li>
+            The outgoing menu becomes non-interactive immediately while the incoming menu becomes interactive
+          </li>
+        </ul>
+        <h4>
+          Save Button
+        </h4>
+        <p>
+          Hover ON
+        </p>
+        <ul>
+          <li>
+            Cursor changes from arrow to pointer
+          </li>
+          <li>
+            Dialogue box fades in over the course of 0.5 seconds above the Save icon reading "Save"
+          </li>
+          <li>
+            Backdrop behind the Save icon goes from dark gray to light gray over the course of 0.5 seconds
+          </li>
+        </ul>
+        <p>
+          Hover OFF
+        </p>
+        <ul>
+          <li>
+            Cursor changes from pointer to arrow
+          </li>
+          <li>
+            Dialogue box fades out over the course of 0.5 seconds
+          </li>
+          <li>
+            Backdrop returns from light gray to dark gray over the course of 0.5 seconds
+          </li>
+          <li>
+            Tooltip disappears when the cursor leaves the button hitbox, even if its dropdown remains open
+          </li>
+        </ul>
+        <p>
+          Click ON
+        </p>
+        <ul>
+          <li>
+            Save icon switches from outline to filled with white over the course of 0.5 seconds
+          </li>
+          <li>
+            Save icon briefly increases in size by 20% then returns to original size over the course of 0.5 seconds
+          </li>
+          <li>
+            Background flashes from light gray to a lighter gray over the course of 0.5 seconds
+          </li>
+          <li>
+            Video is automatically saved to the user's "Watch Later" playlist
+          </li>
+          <li>
+            Save menu fades in over the course of 0.5 seconds
+          </li>
+          <li>
+            Save menu displays the user's available playlists in case the user wants to save the video to a playlist other than "Watch Later"
+          </li>
+          <li>
+            "Watch Later" is displayed as selected by default within the Save menu
+          </li>
+          <li>
+            Save button enters an active state and the Save menu remains open until Click OFF is initiated
+          </li>
+          <li>
+            Share, Save, and More Options are mutually exclusive; only one menu is interactive at a time, even while both menus are briefly visible during the crossfade
+          </li>
+          <li>
+            If another button is currently active, its menu fades out and its button returns to its default state while the newly activated menu simultaneously fades in over the course of 0.5 seconds
+          </li>
+        </ul>
+        <p>
+          Click OFF
+        </p>
+        <ul>
+          <li>
+            Save icon reverts back to outlined state over the course of 0.5 seconds
+          </li>
+          <li>
+            Save icon briefly increases in size by 10% then returns to original size over the course of 0.5 seconds
+          </li>
+          <li>
+            Background flashes from light gray to a lighter gray over the course of 0.5 seconds
+          </li>
+          <li>
+            Save menu fades out over the course of 0.5 seconds
+          </li>
+          <li>
+            Save menu disappears
+          </li>
+          <li>
+            Save button leaves its active state and returns to its default state
+          </li>
+        </ul>
+        <!-- ========================================
+                                                        MORE OPTIONS RULES
+                                    ========================================= -->
+        <p>
+          Click Outside
+        </p>
+        <ul>
+          <li>
+            Clicking outside the three button hitboxes and their open dropdown menus initiates Click OFF for the currently active button
+          </li>
+          <li>
+            The active dropdown fades out over the course of 0.5 seconds and disappears
+          </li>
+          <li>
+            The active button returns to its outlined default state over the course of 0.5 seconds
+          </li>
+        </ul>
+        <p>
+          Hover Menu Controls
+        </p>
+        <ul>
+          <li>
+            Cursor changes to pointer over interactive menu buttons and checkbox hitboxes, including their labels
+          </li>
+          <li>
+            Cursor remains an arrow over non-interactive display elements, including the Try Premium for free button and device sharing choices
+          </li>
+          <li>
+            Cursor returns to an arrow when leaving an interactive control for a non-interactive area
+          </li>
+        </ul>
+        <h4>
+          More Options Button
+        </h4>
+        <p>
+          Hover ON
+        </p>
+        <ul>
+          <li>
+            Cursor changes from arrow to pointer
+          </li>
+          <li>
+            Dialogue box fades in over the course of 0.5 seconds above the three dots icon reading "More Options"
+          </li>
+          <li>
+            Backdrop behind the three dots icon goes from dark gray to light gray over the course of 0.5 seconds
+          </li>
+        </ul>
+        <p>
+          Hover OFF
+        </p>
+        <ul>
+          <li>
+            Cursor changes from pointer to arrow
+          </li>
+          <li>
+            Dialogue box fades out over the course of 0.5 seconds
+          </li>
+          <li>
+            Backdrop returns from light gray to dark gray over the course of 0.5 seconds
+          </li>
+          <li>
+            Tooltip disappears when the cursor leaves the button hitbox, even if its dropdown remains open
+          </li>
+        </ul>
+        <p>
+          Click ON
+        </p>
+        <ul>
+          <li>
+            Three hollow dots icon switches from outline to filled with white over the course of 0.5 seconds
+          </li>
+          <li>
+            Three dots icon briefly increases in size by 20% then returns to original size over the course of 0.5 seconds
+          </li>
+          <li>
+            Background flashes from light gray to a lighter gray over the course of 0.5 seconds
+          </li>
+          <li>
+            Dropdown menu containing "Download" and "Report" fades in beneath the three dots icon over the course of 0.5 seconds
+          </li>
+          <li>
+            Premium icon appears next to "Download" to indicate that the feature requires YouTube Premium
+          </li>
+          <li>
+            More Options dialogue box remains in its original position above the three dots icon while the dropdown menu is open
+          </li>
+          <li>
+            More Options button enters an active state and the dropdown menu remains open until Click OFF is initiated
+          </li>
+          <li>
+            Share, Save, and More Options are mutually exclusive; only one menu is interactive at a time, even while both menus are briefly visible during the crossfade
+          </li>
+          <li>
+            If another button is currently active, its menu fades out and its button returns to its default state while the newly activated menu simultaneously fades in over the course of 0.5 seconds
+          </li>
+        </ul>
+        <p>
+          Click OFF
+        </p>
+        <ul>
+          <li>
+            Three dots icon reverts back to outlined state over the course of 0.5 seconds
+          </li>
+          <li>
+            Three dots icon briefly increases in size by 10% then returns to original size over the course of 0.5 seconds
+          </li>
+          <li>
+            Background flashes from light gray to a lighter gray over the course of 0.5 seconds
+          </li>
+          <li>
+            The currently displayed More Options dropdown fades out over the course of 0.5 seconds
+          </li>
+          <li>
+            Dropdown menu disappears
+          </li>
+          <li>
+            More Options button leaves its active state and returns to its default state
+          </li>
+        </ul>
+        <p>
+          Click Download
+        </p>
+        <ul>
+          <li>
+            Download option background flashes from dark gray to light gray over the course of 0.5 seconds
+          </li>
+          <li>
+            More Options dropdown fades out while the Download dropdown simultaneously fades in over the course of 0.5 seconds
+          </li>
+          <li>
+            More Options dropdown menu is replaced by a Download dropdown menu
+          </li>
+          <li>
+            Download interaction remains anchored beneath the More Options button rather than opening as a modal over the page
+          </li>
+          <li>
+            Download dropdown menu displays the available download options
+          </li>
+          <li>
+            Premium requirement remains visually indicated within the Download interaction
+          </li>
+          <li>
+            Download dropdown menu remains open until Click OFF or Click Back is initiated
+          </li>
+          <li>
+            Download dropdown displays checkboxes for 720p and 1080p
+          </li>
+          <li>
+            Download dropdown displays a "Try Premium for free" button
+          </li>
+          <li>
+            The outgoing menu becomes non-interactive immediately while the incoming menu becomes interactive
+          </li>
+        </ul>
+        <p>
+          Click Report
+        </p>
+        <ul>
+          <li>
+            Report option background flashes from dark gray to light gray over the course of 0.5 seconds
+          </li>
+          <li>
+            More Options dropdown fades out while the Report dropdown simultaneously fades in over the course of 0.5 seconds
+          </li>
+          <li>
+            More Options dropdown menu is replaced by a Report dropdown menu
+          </li>
+          <li>
+            Report interaction remains anchored beneath the More Options button rather than opening as a modal over the page
+          </li>
+          <li>
+            Report dropdown menu displays the available reporting options
+          </li>
+          <li>
+            Report dropdown menu remains open until Click OFF or Click Back is initiated
+          </li>
+          <li>
+            Report dropdown displays a checklist containing: Sexual content, Violent or repulsive content, Hateful or abusive content, Harassment or bullying, Imminent physical harm, Harmful or dangerous acts, Suicide, self-harm, or eating disorders, Misinformation, Child abuse, Promotes terrorism, Spam or misleading, Legal issue
+          </li>
+          <li>
+            The outgoing menu becomes non-interactive immediately while the incoming menu becomes interactive
+          </li>
+        </ul>
+        <p>
+          Click Outside
+        </p>
+        <ul>
+          <li>
+            Clicking outside the three button hitboxes and their open dropdown menus initiates Click OFF for the currently active button
+          </li>
+          <li>
+            The active dropdown fades out over the course of 0.5 seconds and disappears
+          </li>
+          <li>
+            The active button returns to its outlined default state over the course of 0.5 seconds
+          </li>
+        </ul>
+        <p>
+          Hover Menu Controls
+        </p>
+        <ul>
+          <li>
+            Cursor changes to pointer over interactive menu buttons and checkbox hitboxes, including their labels
+          </li>
+          <li>
+            Cursor remains an arrow over non-interactive display elements, including the Try Premium for free button and device sharing choices
+          </li>
+          <li>
+            Cursor returns to an arrow when leaving an interactive control for a non-interactive area
+          </li>
+        </ul>
+        <p>
+          Click Back
+        </p>
+        <ul>
+          <li>
+            The current submenu fades out while the original dropdown simultaneously fades in over the course of 0.5 seconds beneath the active button
+          </li>
+          <li>
+            The active button remains filled and its dropdown stays open
+          </li>
+          <li>
+            The outgoing menu becomes non-interactive immediately while the incoming menu becomes interactive
+          </li>
+        </ul>
+      </section>
+      <!-- ========================================
+                                                FEEDBACK
+                            ========================================= -->
+      <section class="section">
+        <h3>
+          Feedback
+        </h3>
+        <!-- ========================================
+                                                        SHARE BUTTON FEEDBACK
+                                    ========================================= -->
+        <h4>
+          Share Button
+        </h4>
+        <p>
+          Hover ON
+        </p>
+        <ul>
+          <li>
+            Cursor changes from arrow to pointer
+          </li>
+          <li>
+            Dialogue box fades in over the course of 0.5 seconds above the Share icon reading "Share"
+          </li>
+          <li>
+            Backdrop behind the Share icon goes from dark gray to light gray over the course of 0.5 seconds
+          </li>
+        </ul>
+        <p>
+          Hover OFF
+        </p>
+        <ul>
+          <li>
+            Cursor changes from pointer to arrow
+          </li>
+          <li>
+            Dialogue box fades out over the course of 0.5 seconds
+          </li>
+          <li>
+            Backdrop returns from light gray to dark gray over the course of 0.5 seconds
+          </li>
+          <li>
+            Tooltip disappears when the cursor leaves the button hitbox, even if its dropdown remains open
+          </li>
+        </ul>
+        <p>
+          Click ON
+        </p>
+        <ul>
+          <li>
+            Share icon switches from outline to filled with white over the course of 0.5 seconds
+          </li>
+          <li>
+            Share icon briefly increases in size by 20% then returns to original size over the course of 0.5 seconds
+          </li>
+          <li>
+            Background flashes from light gray to a lighter gray over the course of 0.5 seconds
+          </li>
+          <li>
+            Share menu fades in over the course of 0.5 seconds
+          </li>
+          <li>
+            Share menu appears as a dropdown beneath the Share button rather than as a modal over the page
+          </li>
+          <li>
+            Share menu displays the available sharing options and video link
+          </li>
+          <li>
+            If another button is currently active, its menu fades out and its button returns to its default state while the newly activated menu simultaneously fades in over the course of 0.5 seconds
+          </li>
+        </ul>
+        <p>
+          Click OFF
+        </p>
+        <ul>
+          <li>
+            Share icon reverts back to outlined state over the course of 0.5 seconds
+          </li>
+          <li>
+            Share icon briefly increases in size by 10% then returns to original size over the course of 0.5 seconds
+          </li>
+          <li>
+            Background flashes from light gray to a lighter gray over the course of 0.5 seconds
+          </li>
+          <li>
+            Share menu fades out over the course of 0.5 seconds
+          </li>
+          <li>
+            Share menu disappears
+          </li>
+        </ul>
+        <!-- ========================================
+                                                        SAVE BUTTON FEEDBACK
+                                    ========================================= -->
+        <p>
+          Click Outside
+        </p>
+        <ul>
+          <li>
+            Clicking outside the three button hitboxes and their open dropdown menus initiates Click OFF for the currently active button
+          </li>
+          <li>
+            The active dropdown fades out over the course of 0.5 seconds and disappears
+          </li>
+          <li>
+            The active button returns to its outlined default state over the course of 0.5 seconds
+          </li>
+        </ul>
+        <p>
+          Click Share via Device
+        </p>
+        <ul>
+          <li>
+            Share via Device option background flashes from dark gray to light gray over the course of 0.5 seconds
+          </li>
+          <li>
+            Share dropdown fades out while the Share via Device dropdown simultaneously fades in over the course of 0.5 seconds
+          </li>
+          <li>
+            Share dropdown is replaced by a Share via Device dropdown
+          </li>
+          <li>
+            Share via Device dropdown remains anchored beneath the Share button
+          </li>
+          <li>
+            Share via Device dropdown displays Bluetooth, Nearby Share, Email, and Messages
+          </li>
+          <li>
+            Share via Device dropdown remains open until Click OFF or Click Back is initiated
+          </li>
+          <li>
+            The outgoing menu becomes non-interactive immediately while the incoming menu becomes interactive
+          </li>
+        </ul>
+        <p>
+          Click Copy Link
+        </p>
+        <ul>
+          <li>
+            Copy Link button is activated
+          </li>
+          <li>
+            A checkmark and the text "Link copied" appear with a brief bounce over the course of 0.5 seconds
+          </li>
+        </ul>
+        <p>
+          Hover Menu Controls
+        </p>
+        <ul>
+          <li>
+            Cursor changes to pointer over interactive menu buttons and checkbox hitboxes, including their labels
+          </li>
+          <li>
+            Cursor remains an arrow over non-interactive display elements, including the Try Premium for free button and device sharing choices
+          </li>
+          <li>
+            Cursor returns to an arrow when leaving an interactive control for a non-interactive area
+          </li>
+        </ul>
+        <p>
+          Click Back
+        </p>
+        <ul>
+          <li>
+            The current submenu fades out while the original dropdown simultaneously fades in over the course of 0.5 seconds beneath the active button
+          </li>
+          <li>
+            The active button remains filled and its dropdown stays open
+          </li>
+          <li>
+            The outgoing menu becomes non-interactive immediately while the incoming menu becomes interactive
+          </li>
+        </ul>
+        <h4>
+          Save Button
+        </h4>
+        <p>
+          Hover ON
+        </p>
+        <ul>
+          <li>
+            Cursor changes from arrow to pointer
+          </li>
+          <li>
+            Dialogue box fades in over the course of 0.5 seconds above the Save icon reading "Save"
+          </li>
+          <li>
+            Backdrop behind the Save icon goes from dark gray to light gray over the course of 0.5 seconds
+          </li>
+        </ul>
+        <p>
+          Hover OFF
+        </p>
+        <ul>
+          <li>
+            Cursor changes from pointer to arrow
+          </li>
+          <li>
+            Dialogue box fades out over the course of 0.5 seconds
+          </li>
+          <li>
+            Backdrop returns from light gray to dark gray over the course of 0.5 seconds
+          </li>
+          <li>
+            Tooltip disappears when the cursor leaves the button hitbox, even if its dropdown remains open
+          </li>
+        </ul>
+        <p>
+          Click ON
+        </p>
+        <ul>
+          <li>
+            Save icon switches from outline to filled with white over the course of 0.5 seconds
+          </li>
+          <li>
+            Save icon briefly increases in size by 20% then returns to original size over the course of 0.5 seconds
+          </li>
+          <li>
+            Background flashes from light gray to a lighter gray over the course of 0.5 seconds
+          </li>
+          <li>
+            Save menu fades in over the course of 0.5 seconds
+          </li>
+          <li>
+            Save menu displays the user's available playlists in case the user wants to save the video to a playlist other than "Watch Later"
+          </li>
+          <li>
+            "Watch Later" is displayed as selected by default within the Save menu
+          </li>
+          <li>
+            If another button is currently active, its menu fades out and its button returns to its default state while the newly activated menu simultaneously fades in over the course of 0.5 seconds
+          </li>
+        </ul>
+        <p>
+          Click OFF
+        </p>
+        <ul>
+          <li>
+            Save icon reverts back to outlined state over the course of 0.5 seconds
+          </li>
+          <li>
+            Save icon briefly increases in size by 10% then returns to original size over the course of 0.5 seconds
+          </li>
+          <li>
+            Background flashes from light gray to a lighter gray over the course of 0.5 seconds
+          </li>
+          <li>
+            Save menu fades out over the course of 0.5 seconds
+          </li>
+          <li>
+            Save menu disappears
+          </li>
+        </ul>
+        <!-- ========================================
+                                                        MORE OPTIONS FEEDBACK
+                                    ========================================= -->
+        <p>
+          Click Outside
+        </p>
+        <ul>
+          <li>
+            Clicking outside the three button hitboxes and their open dropdown menus initiates Click OFF for the currently active button
+          </li>
+          <li>
+            The active dropdown fades out over the course of 0.5 seconds and disappears
+          </li>
+          <li>
+            The active button returns to its outlined default state over the course of 0.5 seconds
+          </li>
+        </ul>
+        <p>
+          Hover Menu Controls
+        </p>
+        <ul>
+          <li>
+            Cursor changes to pointer over interactive menu buttons and checkbox hitboxes, including their labels
+          </li>
+          <li>
+            Cursor remains an arrow over non-interactive display elements, including the Try Premium for free button and device sharing choices
+          </li>
+          <li>
+            Cursor returns to an arrow when leaving an interactive control for a non-interactive area
+          </li>
+        </ul>
+        <h4>
+          More Options Button
+        </h4>
+        <p>
+          Hover ON
+        </p>
+        <ul>
+          <li>
+            Cursor changes from arrow to pointer
+          </li>
+          <li>
+            Dialogue box fades in over the course of 0.5 seconds above the three dots icon reading "More Options"
+          </li>
+          <li>
+            Backdrop behind the three dots icon goes from dark gray to light gray over the course of 0.5 seconds
+          </li>
+        </ul>
+        <p>
+          Hover OFF
+        </p>
+        <ul>
+          <li>
+            Cursor changes from pointer to arrow
+          </li>
+          <li>
+            Dialogue box fades out over the course of 0.5 seconds
+          </li>
+          <li>
+            Backdrop returns from light gray to dark gray over the course of 0.5 seconds
+          </li>
+          <li>
+            Tooltip disappears when the cursor leaves the button hitbox, even if its dropdown remains open
+          </li>
+        </ul>
+        <p>
+          Click ON
+        </p>
+        <ul>
+          <li>
+            Three hollow dots icon switches from outline to filled with white over the course of 0.5 seconds
+          </li>
+          <li>
+            Three dots icon briefly increases in size by 20% then returns to original size over the course of 0.5 seconds
+          </li>
+          <li>
+            Background flashes from light gray to a lighter gray over the course of 0.5 seconds
+          </li>
+          <li>
+            Dropdown menu containing "Download" and "Report" fades in beneath the three dots icon over the course of 0.5 seconds
+          </li>
+          <li>
+            Premium icon appears next to "Download" to indicate that the feature requires YouTube Premium
+          </li>
+          <li>
+            More Options dialogue box remains in its original position above the three dots icon while the dropdown menu is open
+          </li>
+          <li>
+            If another button is currently active, its menu fades out and its button returns to its default state while the newly activated menu simultaneously fades in over the course of 0.5 seconds
+          </li>
+        </ul>
+        <p>
+          Click OFF
+        </p>
+        <ul>
+          <li>
+            Three dots icon reverts back to outlined state over the course of 0.5 seconds
+          </li>
+          <li>
+            Three dots icon briefly increases in size by 10% then returns to original size over the course of 0.5 seconds
+          </li>
+          <li>
+            Background flashes from light gray to a lighter gray over the course of 0.5 seconds
+          </li>
+          <li>
+            The currently displayed More Options dropdown fades out over the course of 0.5 seconds
+          </li>
+          <li>
+            Dropdown menu disappears
+          </li>
+        </ul>
+        <p>
+          Click Download
+        </p>
+        <ul>
+          <li>
+            Download option background flashes from dark gray to light gray over the course of 0.5 seconds
+          </li>
+          <li>
+            More Options dropdown fades out while the Download dropdown simultaneously fades in over the course of 0.5 seconds
+          </li>
+          <li>
+            More Options dropdown menu is replaced by a Download dropdown menu
+          </li>
+          <li>
+            Download interaction remains anchored beneath the More Options button rather than opening as a modal over the page
+          </li>
+          <li>
+            Download dropdown menu displays the available download options
+          </li>
+          <li>
+            Premium requirement remains visually indicated within the Download interaction
+          </li>
+          <li>
+            Download dropdown displays checkboxes for 720p and 1080p
+          </li>
+          <li>
+            Download dropdown displays a "Try Premium for free" button
+          </li>
+          <li>
+            The outgoing menu becomes non-interactive immediately while the incoming menu becomes interactive
+          </li>
+        </ul>
+        <p>
+          Click Report
+        </p>
+        <ul>
+          <li>
+            Report option background flashes from dark gray to light gray over the course of 0.5 seconds
+          </li>
+          <li>
+            More Options dropdown fades out while the Report dropdown simultaneously fades in over the course of 0.5 seconds
+          </li>
+          <li>
+            More Options dropdown menu is replaced by a Report dropdown menu
+          </li>
+          <li>
+            Report interaction remains anchored beneath the More Options button rather than opening as a modal over the page
+          </li>
+          <li>
+            Report dropdown menu displays the available reporting options
+          </li>
+          <li>
+            Report dropdown displays a checklist containing: Sexual content, Violent or repulsive content, Hateful or abusive content, Harassment or bullying, Imminent physical harm, Harmful or dangerous acts, Suicide, self-harm, or eating disorders, Misinformation, Child abuse, Promotes terrorism, Spam or misleading, Legal issue
+          </li>
+          <li>
+            The outgoing menu becomes non-interactive immediately while the incoming menu becomes interactive
+          </li>
+        </ul>
+        <p>
+          Click Outside
+        </p>
+        <ul>
+          <li>
+            Clicking outside the three button hitboxes and their open dropdown menus initiates Click OFF for the currently active button
+          </li>
+          <li>
+            The active dropdown fades out over the course of 0.5 seconds and disappears
+          </li>
+          <li>
+            The active button returns to its outlined default state over the course of 0.5 seconds
+          </li>
+        </ul>
+        <p>
+          Hover Menu Controls
+        </p>
+        <ul>
+          <li>
+            Cursor changes to pointer over interactive menu buttons and checkbox hitboxes, including their labels
+          </li>
+          <li>
+            Cursor remains an arrow over non-interactive display elements, including the Try Premium for free button and device sharing choices
+          </li>
+          <li>
+            Cursor returns to an arrow when leaving an interactive control for a non-interactive area
+          </li>
+        </ul>
+        <p>
+          Click Back
+        </p>
+        <ul>
+          <li>
+            The current submenu fades out while the original dropdown simultaneously fades in over the course of 0.5 seconds beneath the active button
+          </li>
+          <li>
+            The active button remains filled and its dropdown stays open
+          </li>
+          <li>
+            The outgoing menu becomes non-interactive immediately while the incoming menu becomes interactive
+          </li>
+        </ul>
+      </section>
+      <!-- ========================================
+                                                LOOPS AND MODES
+                            ========================================= -->
+      <section class="section">
+        <h3>
+          Loops and Modes
+        </h3>
+        <h4>
+          Share Button
+        </h4>
+        <p>
+          Loops
+        </p>
+        <p>
+          N/A
+        </p>
+        <p>
+          Modes
+        </p>
+        <p>
+          N/A
+        </p>
+        <h4>
+          Save Button
+        </h4>
+        <p>
+          Loops
+        </p>
+        <p>
+          N/A
+        </p>
+        <p>
+          Modes
+        </p>
+        <p>
+          N/A
+        </p>
+        <h4>
+          More Options Button
+        </h4>
+        <p>
+          Loops
+        </p>
+        <p>
+          N/A
+        </p>
+        <p>
+          Modes
+        </p>
+        <p>
+          N/A
+        </p>
+      </section>
     </div>
-   </div>
-   <div aria-label="Ask (non-interactive)" class="static-action">
-    <img alt="Ask" src="assets/images/outline_ask.png"/>
-   </div>
-   <div class="action-wrapper" data-action="save">
-    <button aria-controls="save-menu" aria-expanded="false" aria-label="Save" class="action-button" type="button">
-     <img alt="" class="action-icon outline-icon" src="assets/images/outline_save.png"/>
-     <img alt="" class="action-icon filled-icon" src="assets/images/full_save.png"/>
-    </button>
-    <span class="action-tooltip">
-     Save
-    </span>
-    <div aria-hidden="true" class="action-menu" id="save-menu">
-     <div class="menu-heading">
-      Save to playlist
-     </div>
-     <label class="playlist-option">
-      <input checked="" id="watch-later" type="checkbox"/>
-      Watch Later
-     </label>
-     <p class="menu-note">
-      Watch Later is selected automatically when Save opens.
-     </p>
-     <p class="menu-note">
-      Other playlists would appear here when connected to an account.
-     </p>
-    </div>
-   </div>
-   <div class="action-wrapper" data-action="options">
-    <button aria-controls="options-menu" aria-expanded="false" aria-label="More Options" class="action-button" type="button">
-     <img alt="" class="action-icon outline-icon" src="assets/images/outline_dots.png"/>
-     <img alt="" class="action-icon filled-icon" src="assets/images/full_dots.png"/>
-    </button>
-    <span class="action-tooltip">
-     More Options
-    </span>
-    <div aria-hidden="true" class="action-menu" id="options-menu">
-     <div class="menu-panel" data-panel="root">
-      <button class="menu-option" data-open-panel="download" type="button">
-       Download
-       <span aria-label="Requires YouTube Premium" class="premium-mark">
-        Premium
-       </span>
-      </button>
-      <button class="menu-option" data-open-panel="report" type="button">
-       Report
-      </button>
-     </div>
-     <div class="menu-panel" data-panel="download" hidden="">
-      <button class="menu-back" type="button">
-       <span aria-hidden="true" class="back-arrow">
-        ←
-       </span>
-       <span>
-        Back
-       </span>
-      </button>
-      <div class="menu-heading">
-       Download
-      </div>
-      <fieldset class="download-choices">
-       <legend>
-        Download quality
-       </legend>
-       <label>
-        <input name="quality" type="checkbox" value="720p"/>
-        720p
-       </label>
-       <label>
-        <input name="quality" type="checkbox" value="1080p"/>
-        1080p
-       </label>
-      </fieldset>
-      <button class="premium-cta" type="button">
-       Try Premium for free
-      </button>
-      <p class="menu-note premium-note">
-       Requires YouTube Premium
-      </p>
-     </div>
-     <div class="menu-panel" data-panel="report" hidden="">
-      <button class="menu-back" type="button">
-       <span aria-hidden="true" class="back-arrow">
-        ←
-       </span>
-       <span>
-        Back
-       </span>
-      </button>
-      <div class="menu-heading">
-       Report
-      </div>
-      <fieldset class="report-choices">
-       <legend>
-        Reason for reporting
-       </legend>
-       <label>
-        <input name="report-reason" type="checkbox" value="Sexual content"/>
-        Sexual content
-       </label>
-       <label>
-        <input name="report-reason" type="checkbox" value="Violent or repulsive content"/>
-        Violent or repulsive content
-       </label>
-       <label>
-        <input name="report-reason" type="checkbox" value="Hateful or abusive content"/>
-        Hateful or abusive content
-       </label>
-       <label>
-        <input name="report-reason" type="checkbox" value="Harassment or bullying"/>
-        Harassment or bullying
-       </label>
-       <label>
-        <input name="report-reason" type="checkbox" value="Imminent physical harm"/>
-        Imminent physical harm
-       </label>
-       <label>
-        <input name="report-reason" type="checkbox" value="Harmful or dangerous acts"/>
-        Harmful or dangerous acts
-       </label>
-       <label>
-        <input name="report-reason" type="checkbox" value="Suicide, self-harm, or eating disorders"/>
-        Suicide, self-harm, or eating disorders
-       </label>
-       <label>
-        <input name="report-reason" type="checkbox" value="Misinformation"/>
-        Misinformation
-       </label>
-       <label>
-        <input name="report-reason" type="checkbox" value="Child abuse"/>
-        Child abuse
-       </label>
-       <label>
-        <input name="report-reason" type="checkbox" value="Promotes terrorism"/>
-        Promotes terrorism
-       </label>
-       <label>
-        <input name="report-reason" type="checkbox" value="Spam or misleading"/>
-        Spam or misleading
-       </label>
-       <label>
-        <input name="report-reason" type="checkbox" value="Legal issue"/>
-        Legal issue
-       </label>
-      </fieldset>
-     </div>
-    </div>
-   </div>
-  </div>
-  <!-- ========================================
-         DESCRIPTION
-    ========================================= -->
-  <div class="container_wrapper">
-   <!-- ========================================
-           TRIGGERS
-      ========================================= -->
-   <section class="section">
-    <h3>
-     Triggers
-    </h3>
-    <!-- SHARE BUTTON -->
-    <h4>
-     Share Button
-    </h4>
-    <ul>
-     <li>
-      Hover ON
-     </li>
-     <li>
-      Hover OFF
-     </li>
-     <li>
-      Click ON
-     </li>
-     <li>
-      Click OFF
-     </li>
-     <li>
-      Click Outside
-     </li>
-     <li>
-      Click Share via Device
-     </li>
-     <li>
-      Click Copy Link
-     </li>
-    </ul>
-    <!-- SAVE BUTTON -->
-    <h4>
-     Save Button
-    </h4>
-    <ul>
-     <li>
-      Hover ON
-     </li>
-     <li>
-      Hover OFF
-     </li>
-     <li>
-      Click ON
-     </li>
-     <li>
-      Click OFF
-     </li>
-     <li>
-      Click Outside
-     </li>
-    </ul>
-    <!-- MORE OPTIONS BUTTON -->
-    <h4>
-     More Options Button
-    </h4>
-    <ul>
-     <li>
-      Hover ON
-     </li>
-     <li>
-      Hover OFF
-     </li>
-     <li>
-      Click ON
-     </li>
-     <li>
-      Click OFF
-     </li>
-     <li>
-      Click Download
-     </li>
-     <li>
-      Click Report
-     </li>
-     <li>
-      Click Outside
-     </li>
-    </ul>
-   </section>
-   <!-- ========================================
-           RULES
-      ========================================= -->
-   <section class="section">
-    <h3>
-     Rules
-    </h3>
-    <!-- ========================================
-             SHARE BUTTON RULES
-        ========================================= -->
-    <h4>
-     Share Button
-    </h4>
-    <p>
-     Hover ON
-    </p>
-    <ul>
-     <li>
-      Cursor changes from arrow to pointer
-     </li>
-     <li>
-      Dialogue box fades in over the course of 0.5 seconds above the Share icon reading "Share"
-     </li>
-     <li>
-      Backdrop behind the Share icon goes from dark gray to light gray over the course of 0.5 seconds
-     </li>
-    </ul>
-    <p>
-     Hover OFF
-    </p>
-    <ul>
-     <li>
-      Cursor changes from pointer to arrow
-     </li>
-     <li>
-      Dialogue box fades out over the course of 0.5 seconds
-     </li>
-     <li>
-      Backdrop returns from light gray to dark gray over the course of 0.5 seconds
-     </li>
-     <li>
-      Tooltip disappears when the cursor leaves the button hitbox, even if its dropdown remains open
-     </li>
-    </ul>
-    <p>
-     Click ON
-    </p>
-    <ul>
-     <li>
-      Share icon switches from outline to filled with white over the course of 0.5 seconds
-     </li>
-     <li>
-      Share icon briefly increases in size by 20% then returns to original size over the course of 0.5 seconds
-     </li>
-     <li>
-      Background flashes from light gray to a lighter gray over the course of 0.5 seconds
-     </li>
-     <li>
-      Share menu fades in over the course of 0.5 seconds
-     </li>
-     <li>
-      Share menu appears as a dropdown beneath the Share button rather than as a modal over the page
-     </li>
-     <li>
-      Share menu displays the available sharing options and video link
-     </li>
-     <li>
-      Share button enters an active state and the Share menu remains open until Click OFF is initiated
-     </li>
-     <li>
-      If the Save or More Options button is currently active, its menu closes and its button returns to its default state before the Share menu opens
-     </li>
-     <li>
-      Share, Save, and More Options are mutually exclusive; only one button and its corresponding menu can be active at a time
-     </li>
-    </ul>
-    <p>
-     Click OFF
-    </p>
-    <ul>
-     <li>
-      Share icon reverts back to outlined state over the course of 0.5 seconds
-     </li>
-     <li>
-      Share icon briefly increases in size by 10% then returns to original size over the course of 0.5 seconds
-     </li>
-     <li>
-      Background flashes from light gray to a lighter gray over the course of 0.5 seconds
-     </li>
-     <li>
-      Share menu fades out over the course of 0.5 seconds
-     </li>
-     <li>
-      Share menu disappears
-     </li>
-     <li>
-      Share button leaves its active state and returns to its default state
-     </li>
-    </ul>
-    <!-- ========================================
-             SAVE BUTTON RULES
-        ========================================= -->
-    <p>
-     Click Outside
-    </p>
-    <ul>
-     <li>
-      Clicking outside the three button hitboxes and their open dropdown menus initiates Click OFF for the currently active button
-     </li>
-     <li>
-      The active dropdown fades out over the course of 0.5 seconds and disappears
-     </li>
-     <li>
-      The active button returns to its outlined default state over the course of 0.5 seconds
-     </li>
-    </ul>
-    <p>
-     Click Share via Device
-    </p>
-    <ul>
-     <li>
-      Share via Device option background flashes from dark gray to light gray over the course of 0.5 seconds
-     </li>
-     <li>
-      Share dropdown is replaced by a Share via Device dropdown
-     </li>
-     <li>
-      Share via Device dropdown fades in over the course of 0.5 seconds
-     </li>
-     <li>
-      Share via Device dropdown remains anchored beneath the Share button
-     </li>
-     <li>
-      Share via Device dropdown displays Bluetooth, Nearby Share, Email, and Messages
-     </li>
-     <li>
-      Share via Device dropdown remains open until Click OFF is initiated
-     </li>
-    </ul>
-    <p>
-     Click Copy Link
-    </p>
-    <ul>
-     <li>
-      Copy Link button is activated
-     </li>
-     <li>
-      A checkmark and the text "Link copied" appear with a brief bounce over the course of 0.5 seconds
-     </li>
-     <li>
-      The video URL is copied to the device clipboard
-     </li>
-    </ul>
-    <h4>
-     Save Button
-    </h4>
-    <p>
-     Hover ON
-    </p>
-    <ul>
-     <li>
-      Cursor changes from arrow to pointer
-     </li>
-     <li>
-      Dialogue box fades in over the course of 0.5 seconds above the Save icon reading "Save"
-     </li>
-     <li>
-      Backdrop behind the Save icon goes from dark gray to light gray over the course of 0.5 seconds
-     </li>
-    </ul>
-    <p>
-     Hover OFF
-    </p>
-    <ul>
-     <li>
-      Cursor changes from pointer to arrow
-     </li>
-     <li>
-      Dialogue box fades out over the course of 0.5 seconds
-     </li>
-     <li>
-      Backdrop returns from light gray to dark gray over the course of 0.5 seconds
-     </li>
-     <li>
-      Tooltip disappears when the cursor leaves the button hitbox, even if its dropdown remains open
-     </li>
-    </ul>
-    <p>
-     Click ON
-    </p>
-    <ul>
-     <li>
-      Save icon switches from outline to filled with white over the course of 0.5 seconds
-     </li>
-     <li>
-      Save icon briefly increases in size by 20% then returns to original size over the course of 0.5 seconds
-     </li>
-     <li>
-      Background flashes from light gray to a lighter gray over the course of 0.5 seconds
-     </li>
-     <li>
-      Video is automatically saved to the user's "Watch Later" playlist
-     </li>
-     <li>
-      Save menu fades in over the course of 0.5 seconds
-     </li>
-     <li>
-      Save menu displays the user's available playlists in case the user wants to save the video to a playlist other than "Watch Later"
-     </li>
-     <li>
-      "Watch Later" is displayed as selected by default within the Save menu
-     </li>
-     <li>
-      Save button enters an active state and the Save menu remains open until Click OFF is initiated
-     </li>
-     <li>
-      If the Share or More Options button is currently active, its menu closes and its button returns to its default state before the Save menu opens
-     </li>
-     <li>
-      Share, Save, and More Options are mutually exclusive; only one button and its corresponding menu can be active at a time
-     </li>
-    </ul>
-    <p>
-     Click OFF
-    </p>
-    <ul>
-     <li>
-      Save icon reverts back to outlined state over the course of 0.5 seconds
-     </li>
-     <li>
-      Save icon briefly increases in size by 10% then returns to original size over the course of 0.5 seconds
-     </li>
-     <li>
-      Background flashes from light gray to a lighter gray over the course of 0.5 seconds
-     </li>
-     <li>
-      Save menu fades out over the course of 0.5 seconds
-     </li>
-     <li>
-      Save menu disappears
-     </li>
-     <li>
-      Save button leaves its active state and returns to its default state
-     </li>
-    </ul>
-    <!-- ========================================
-             MORE OPTIONS RULES
-        ========================================= -->
-    <p>
-     Click Outside
-    </p>
-    <ul>
-     <li>
-      Clicking outside the three button hitboxes and their open dropdown menus initiates Click OFF for the currently active button
-     </li>
-     <li>
-      The active dropdown fades out over the course of 0.5 seconds and disappears
-     </li>
-     <li>
-      The active button returns to its outlined default state over the course of 0.5 seconds
-     </li>
-    </ul>
-    <h4>
-     More Options Button
-    </h4>
-    <p>
-     Hover ON
-    </p>
-    <ul>
-     <li>
-      Cursor changes from arrow to pointer
-     </li>
-     <li>
-      Dialogue box fades in over the course of 0.5 seconds above the three dots icon reading "More Options"
-     </li>
-     <li>
-      Backdrop behind the three dots icon goes from dark gray to light gray over the course of 0.5 seconds
-     </li>
-    </ul>
-    <p>
-     Hover OFF
-    </p>
-    <ul>
-     <li>
-      Cursor changes from pointer to arrow
-     </li>
-     <li>
-      Dialogue box fades out over the course of 0.5 seconds
-     </li>
-     <li>
-      Backdrop returns from light gray to dark gray over the course of 0.5 seconds
-     </li>
-     <li>
-      Tooltip disappears when the cursor leaves the button hitbox, even if its dropdown remains open
-     </li>
-    </ul>
-    <p>
-     Click ON
-    </p>
-    <ul>
-     <li>
-      Three hollow dots icon switches from outline to filled with white over the course of 0.5 seconds
-     </li>
-     <li>
-      Three dots icon briefly increases in size by 20% then returns to original size over the course of 0.5 seconds
-     </li>
-     <li>
-      Background flashes from light gray to a lighter gray over the course of 0.5 seconds
-     </li>
-     <li>
-      Dropdown menu containing "Download" and "Report" fades in beneath the three dots icon over the course of 0.5 seconds
-     </li>
-     <li>
-      Premium icon appears next to "Download" to indicate that the feature requires YouTube Premium
-     </li>
-     <li>
-      More Options dialogue box remains in its original position above the three dots icon while the dropdown menu is open
-     </li>
-     <li>
-      More Options button enters an active state and the dropdown menu remains open until Click OFF is initiated
-     </li>
-     <li>
-      If the Share or Save button is currently active, its menu closes and its button returns to its default state before the More Options menu opens
-     </li>
-     <li>
-      Share, Save, and More Options are mutually exclusive; only one button and its corresponding menu can be active at a time
-     </li>
-    </ul>
-    <p>
-     Click OFF
-    </p>
-    <ul>
-     <li>
-      Three dots icon reverts back to outlined state over the course of 0.5 seconds
-     </li>
-     <li>
-      Three dots icon briefly increases in size by 10% then returns to original size over the course of 0.5 seconds
-     </li>
-     <li>
-      Background flashes from light gray to a lighter gray over the course of 0.5 seconds
-     </li>
-     <li>
-      Dropdown menu containing "Download" and "Report" fades out over the course of 0.5 seconds
-     </li>
-     <li>
-      Dropdown menu disappears
-     </li>
-     <li>
-      More Options button leaves its active state and returns to its default state
-     </li>
-    </ul>
-    <p>
-     Click Download
-    </p>
-    <ul>
-     <li>
-      Download option background flashes from dark gray to light gray over the course of 0.5 seconds
-     </li>
-     <li>
-      More Options dropdown menu is replaced by a Download dropdown menu
-     </li>
-     <li>
-      Download dropdown menu fades in over the course of 0.5 seconds
-     </li>
-     <li>
-      Download interaction remains anchored beneath the More Options button rather than opening as a modal over the page
-     </li>
-     <li>
-      Download dropdown menu displays the available download options
-     </li>
-     <li>
-      Premium requirement remains visually indicated within the Download interaction
-     </li>
-     <li>
-      Download dropdown menu remains open until Click OFF is initiated
-     </li>
-     <li>
-      Download dropdown displays checkboxes for 720p and 1080p
-     </li>
-     <li>
-      Download dropdown displays a "Try Premium for free" button
-     </li>
-    </ul>
-    <p>
-     Click Report
-    </p>
-    <ul>
-     <li>
-      Report option background flashes from dark gray to light gray over the course of 0.5 seconds
-     </li>
-     <li>
-      More Options dropdown menu is replaced by a Report dropdown menu
-     </li>
-     <li>
-      Report dropdown menu fades in over the course of 0.5 seconds
-     </li>
-     <li>
-      Report interaction remains anchored beneath the More Options button rather than opening as a modal over the page
-     </li>
-     <li>
-      Report dropdown menu displays the available reporting options
-     </li>
-     <li>
-      Report dropdown menu remains open until Click OFF is initiated
-     </li>
-     <li>
-      Report dropdown displays a checklist containing: Sexual content, Violent or repulsive content, Hateful or abusive content, Harassment or bullying, Imminent physical harm, Harmful or dangerous acts, Suicide, self-harm, or eating disorders, Misinformation, Child abuse, Promotes terrorism, Spam or misleading, Legal issue
-     </li>
-    </ul>
-    <p>
-     Click Outside
-    </p>
-    <ul>
-     <li>
-      Clicking outside the three button hitboxes and their open dropdown menus initiates Click OFF for the currently active button
-     </li>
-     <li>
-      The active dropdown fades out over the course of 0.5 seconds and disappears
-     </li>
-     <li>
-      The active button returns to its outlined default state over the course of 0.5 seconds
-     </li>
-    </ul>
-   </section>
-   <!-- ========================================
-           FEEDBACK
-      ========================================= -->
-   <section class="section">
-    <h3>
-     Feedback
-    </h3>
-    <!-- ========================================
-             SHARE BUTTON FEEDBACK
-        ========================================= -->
-    <h4>
-     Share Button
-    </h4>
-    <p>
-     Hover ON
-    </p>
-    <ul>
-     <li>
-      Cursor changes from arrow to pointer
-     </li>
-     <li>
-      Dialogue box fades in over the course of 0.5 seconds above the Share icon reading "Share"
-     </li>
-     <li>
-      Backdrop behind the Share icon goes from dark gray to light gray over the course of 0.5 seconds
-     </li>
-    </ul>
-    <p>
-     Hover OFF
-    </p>
-    <ul>
-     <li>
-      Cursor changes from pointer to arrow
-     </li>
-     <li>
-      Dialogue box fades out over the course of 0.5 seconds
-     </li>
-     <li>
-      Backdrop returns from light gray to dark gray over the course of 0.5 seconds
-     </li>
-     <li>
-      Tooltip disappears when the cursor leaves the button hitbox, even if its dropdown remains open
-     </li>
-    </ul>
-    <p>
-     Click ON
-    </p>
-    <ul>
-     <li>
-      Share icon switches from outline to filled with white over the course of 0.5 seconds
-     </li>
-     <li>
-      Share icon briefly increases in size by 20% then returns to original size over the course of 0.5 seconds
-     </li>
-     <li>
-      Background flashes from light gray to a lighter gray over the course of 0.5 seconds
-     </li>
-     <li>
-      Share menu fades in over the course of 0.5 seconds
-     </li>
-     <li>
-      Share menu appears as a dropdown beneath the Share button rather than as a modal over the page
-     </li>
-     <li>
-      Share menu displays the available sharing options and video link
-     </li>
-    </ul>
-    <p>
-     Click OFF
-    </p>
-    <ul>
-     <li>
-      Share icon reverts back to outlined state over the course of 0.5 seconds
-     </li>
-     <li>
-      Share icon briefly increases in size by 10% then returns to original size over the course of 0.5 seconds
-     </li>
-     <li>
-      Background flashes from light gray to a lighter gray over the course of 0.5 seconds
-     </li>
-     <li>
-      Share menu fades out over the course of 0.5 seconds
-     </li>
-     <li>
-      Share menu disappears
-     </li>
-    </ul>
-    <!-- ========================================
-             SAVE BUTTON FEEDBACK
-        ========================================= -->
-    <p>
-     Click Outside
-    </p>
-    <ul>
-     <li>
-      Clicking outside the three button hitboxes and their open dropdown menus initiates Click OFF for the currently active button
-     </li>
-     <li>
-      The active dropdown fades out over the course of 0.5 seconds and disappears
-     </li>
-     <li>
-      The active button returns to its outlined default state over the course of 0.5 seconds
-     </li>
-    </ul>
-    <p>
-     Click Share via Device
-    </p>
-    <ul>
-     <li>
-      Share via Device option background flashes from dark gray to light gray over the course of 0.5 seconds
-     </li>
-     <li>
-      Share dropdown is replaced by a Share via Device dropdown
-     </li>
-     <li>
-      Share via Device dropdown fades in over the course of 0.5 seconds
-     </li>
-     <li>
-      Share via Device dropdown remains anchored beneath the Share button
-     </li>
-     <li>
-      Share via Device dropdown displays Bluetooth, Nearby Share, Email, and Messages
-     </li>
-     <li>
-      Share via Device dropdown remains open until Click OFF is initiated
-     </li>
-    </ul>
-    <p>
-     Click Copy Link
-    </p>
-    <ul>
-     <li>
-      Copy Link button is activated
-     </li>
-     <li>
-      A checkmark and the text "Link copied" appear with a brief bounce over the course of 0.5 seconds
-     </li>
-    </ul>
-    <h4>
-     Save Button
-    </h4>
-    <p>
-     Hover ON
-    </p>
-    <ul>
-     <li>
-      Cursor changes from arrow to pointer
-     </li>
-     <li>
-      Dialogue box fades in over the course of 0.5 seconds above the Save icon reading "Save"
-     </li>
-     <li>
-      Backdrop behind the Save icon goes from dark gray to light gray over the course of 0.5 seconds
-     </li>
-    </ul>
-    <p>
-     Hover OFF
-    </p>
-    <ul>
-     <li>
-      Cursor changes from pointer to arrow
-     </li>
-     <li>
-      Dialogue box fades out over the course of 0.5 seconds
-     </li>
-     <li>
-      Backdrop returns from light gray to dark gray over the course of 0.5 seconds
-     </li>
-     <li>
-      Tooltip disappears when the cursor leaves the button hitbox, even if its dropdown remains open
-     </li>
-    </ul>
-    <p>
-     Click ON
-    </p>
-    <ul>
-     <li>
-      Save icon switches from outline to filled with white over the course of 0.5 seconds
-     </li>
-     <li>
-      Save icon briefly increases in size by 20% then returns to original size over the course of 0.5 seconds
-     </li>
-     <li>
-      Background flashes from light gray to a lighter gray over the course of 0.5 seconds
-     </li>
-     <li>
-      Save menu fades in over the course of 0.5 seconds
-     </li>
-     <li>
-      Save menu displays the user's available playlists in case the user wants to save the video to a playlist other than "Watch Later"
-     </li>
-     <li>
-      "Watch Later" is displayed as selected by default within the Save menu
-     </li>
-    </ul>
-    <p>
-     Click OFF
-    </p>
-    <ul>
-     <li>
-      Save icon reverts back to outlined state over the course of 0.5 seconds
-     </li>
-     <li>
-      Save icon briefly increases in size by 10% then returns to original size over the course of 0.5 seconds
-     </li>
-     <li>
-      Background flashes from light gray to a lighter gray over the course of 0.5 seconds
-     </li>
-     <li>
-      Save menu fades out over the course of 0.5 seconds
-     </li>
-     <li>
-      Save menu disappears
-     </li>
-    </ul>
-    <!-- ========================================
-             MORE OPTIONS FEEDBACK
-        ========================================= -->
-    <p>
-     Click Outside
-    </p>
-    <ul>
-     <li>
-      Clicking outside the three button hitboxes and their open dropdown menus initiates Click OFF for the currently active button
-     </li>
-     <li>
-      The active dropdown fades out over the course of 0.5 seconds and disappears
-     </li>
-     <li>
-      The active button returns to its outlined default state over the course of 0.5 seconds
-     </li>
-    </ul>
-    <h4>
-     More Options Button
-    </h4>
-    <p>
-     Hover ON
-    </p>
-    <ul>
-     <li>
-      Cursor changes from arrow to pointer
-     </li>
-     <li>
-      Dialogue box fades in over the course of 0.5 seconds above the three dots icon reading "More Options"
-     </li>
-     <li>
-      Backdrop behind the three dots icon goes from dark gray to light gray over the course of 0.5 seconds
-     </li>
-    </ul>
-    <p>
-     Hover OFF
-    </p>
-    <ul>
-     <li>
-      Cursor changes from pointer to arrow
-     </li>
-     <li>
-      Dialogue box fades out over the course of 0.5 seconds
-     </li>
-     <li>
-      Backdrop returns from light gray to dark gray over the course of 0.5 seconds
-     </li>
-     <li>
-      Tooltip disappears when the cursor leaves the button hitbox, even if its dropdown remains open
-     </li>
-    </ul>
-    <p>
-     Click ON
-    </p>
-    <ul>
-     <li>
-      Three hollow dots icon switches from outline to filled with white over the course of 0.5 seconds
-     </li>
-     <li>
-      Three dots icon briefly increases in size by 20% then returns to original size over the course of 0.5 seconds
-     </li>
-     <li>
-      Background flashes from light gray to a lighter gray over the course of 0.5 seconds
-     </li>
-     <li>
-      Dropdown menu containing "Download" and "Report" fades in beneath the three dots icon over the course of 0.5 seconds
-     </li>
-     <li>
-      Premium icon appears next to "Download" to indicate that the feature requires YouTube Premium
-     </li>
-     <li>
-      More Options dialogue box remains in its original position above the three dots icon while the dropdown menu is open
-     </li>
-    </ul>
-    <p>
-     Click OFF
-    </p>
-    <ul>
-     <li>
-      Three dots icon reverts back to outlined state over the course of 0.5 seconds
-     </li>
-     <li>
-      Three dots icon briefly increases in size by 10% then returns to original size over the course of 0.5 seconds
-     </li>
-     <li>
-      Background flashes from light gray to a lighter gray over the course of 0.5 seconds
-     </li>
-     <li>
-      Dropdown menu containing "Download" and "Report" fades out over the course of 0.5 seconds
-     </li>
-     <li>
-      Dropdown menu disappears
-     </li>
-    </ul>
-    <p>
-     Click Download
-    </p>
-    <ul>
-     <li>
-      Download option background flashes from dark gray to light gray over the course of 0.5 seconds
-     </li>
-     <li>
-      More Options dropdown menu is replaced by a Download dropdown menu
-     </li>
-     <li>
-      Download dropdown menu fades in over the course of 0.5 seconds
-     </li>
-     <li>
-      Download interaction remains anchored beneath the More Options button rather than opening as a modal over the page
-     </li>
-     <li>
-      Download dropdown menu displays the available download options
-     </li>
-     <li>
-      Premium requirement remains visually indicated within the Download interaction
-     </li>
-     <li>
-      Download dropdown displays checkboxes for 720p and 1080p
-     </li>
-     <li>
-      Download dropdown displays a "Try Premium for free" button
-     </li>
-    </ul>
-    <p>
-     Click Report
-    </p>
-    <ul>
-     <li>
-      Report option background flashes from dark gray to light gray over the course of 0.5 seconds
-     </li>
-     <li>
-      More Options dropdown menu is replaced by a Report dropdown menu
-     </li>
-     <li>
-      Report dropdown menu fades in over the course of 0.5 seconds
-     </li>
-     <li>
-      Report interaction remains anchored beneath the More Options button rather than opening as a modal over the page
-     </li>
-     <li>
-      Report dropdown menu displays the available reporting options
-     </li>
-     <li>
-      Report dropdown displays a checklist containing: Sexual content, Violent or repulsive content, Hateful or abusive content, Harassment or bullying, Imminent physical harm, Harmful or dangerous acts, Suicide, self-harm, or eating disorders, Misinformation, Child abuse, Promotes terrorism, Spam or misleading, Legal issue
-     </li>
-    </ul>
-    <p>
-     Click Outside
-    </p>
-    <ul>
-     <li>
-      Clicking outside the three button hitboxes and their open dropdown menus initiates Click OFF for the currently active button
-     </li>
-     <li>
-      The active dropdown fades out over the course of 0.5 seconds and disappears
-     </li>
-     <li>
-      The active button returns to its outlined default state over the course of 0.5 seconds
-     </li>
-    </ul>
-   </section>
-   <!-- ========================================
-           LOOPS AND MODES
-      ========================================= -->
-   <section class="section">
-    <h3>
-     Loops and Modes
-    </h3>
-    <h4>
-     Share Button
-    </h4>
-    <p>
-     Loops
-    </p>
-    <p>
-     N/A
-    </p>
-    <p>
-     Modes
-    </p>
-    <p>
-     N/A
-    </p>
-    <h4>
-     Save Button
-    </h4>
-    <p>
-     Loops
-    </p>
-    <p>
-     N/A
-    </p>
-    <p>
-     Modes
-    </p>
-    <p>
-     N/A
-    </p>
-    <h4>
-     More Options Button
-    </h4>
-    <p>
-     Loops
-    </p>
-    <p>
-     N/A
-    </p>
-    <p>
-     Modes
-    </p>
-    <p>
-     N/A
-    </p>
-   </section>
-  </div>
-  <script src="assets/scripts/main.js">
-  </script>
- </body>
+    <script src="assets/scripts/main.js">
+    </script>
+  </body>
 </html>
