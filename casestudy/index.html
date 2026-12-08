@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>IDM241 | Case Study</title>
+
+    <link rel="stylesheet" href="styles/normalize.css">
+    <link rel="stylesheet" href="styles/main.css">
+  </head>
+
+  <body>
+
+    <!-- HEADER / HERO -->
+
+    <header class="hero">
+
+      <p class="project_label">IDM 241 | Microinteractions</p>
+
+      <h1>YouTube Microinteractions</h1>
+
+      <div class="hero_visual">
+
+        <div class="action_bar">
+
+          <!-- LIKE / DISLIKE -->
+
+          <div class="rating_controls">
+
+            <div class="like_button">
+              <img src="images/outline_thumb_up.png" alt="Like">
+              <span class="like_count">0</span>
+            </div>
+
+            <div class="rating_divider"></div>
+
+            <div class="dislike_button">
+              <img src="images/outline_thumb_down.png" alt="Dislike">
+            </div>
+
+          </div>
+
+          <!-- SHARE -->
+
+          <div class="action_button">
+            <img src="images/outline_share.png" alt="Share">
+          </div>
+
+          <!-- ASK -->
+
+          <div class="action_button">
+            <img src="images/outline_ask.png" alt="Ask">
+          </div>
+
+          <!-- SAVE -->
+
+          <div class="action_button">
+            <img src="images/outline_save.png" alt="Save">
+          </div>
+
+          <!-- MORE OPTIONS -->
+
+          <div class="action_button">
+            <img src="images/outline_dots.png" alt="More Options">
+          </div>
+
+        </div>
+
+      </div>
+
+      <div class="project_details">
+
+        <div class="detail">
+          <h3>Role</h3>
+          <p>UX/UI Designer & Developer</p>
+        </div>
+
+        <div class="detail">
+          <h3>Timeline</h3>
+          <p>Fall 2026</p>
+        </div>
+
+        <div class="detail">
+          <h3>Project Type</h3>
+          <p>Individual Project</p>
+        </div>
+
+        <div class="detail">
+          <h3>Tools</h3>
+          <p>HTML, CSS, JavaScript</p>
+        </div>
+
+      </div>
+
+    </header>
+
+
+    <!-- CASE STUDY CONTENT -->
+
+    <main class="case_study">
+
+
+      <!-- OVERVIEW -->
+
+      <section class="section">
+
+        <h2>Overview</h2>
+
+        <p>
+          YouTube is a platform built around frequent, small interactions that allow users to engage with and manage video content. Despite the familiarity of its interface, several of these interactions lack meaningful visual feedback, require unnecessary steps, or interrupt the user's viewing experience. This project explored how improvements to existing microinteractions could create a more responsive, intuitive, and cohesive user experience without compromising the familiarity of YouTube's interface.
+        </p>
+
+      </section>
+
+
+      <!-- CONTEXT AND CHALLENGES -->
+
+      <section class="section">
+
+        <h2>Context and Challenges</h2>
+
+        <h3>Background</h3>
+
+        <p>
+          Developed as an individual project for IDM 241 at Drexel University, this project focused on identifying opportunities to improve microinteractions within Youtube’s interface. The project was divided into three stages: Alpha, Beta, and Final, with each stage being more advanced.
+        </p>
+
+        <p>
+          As the sole designer and developer, I was responsible for evaluating the existing interface, identifying opportunities for improvement, documenting interaction behavior, creating visualizations, developing functional prototypes, and refining the experience.
+        </p>
+
+
+        <h3>The Problem</h3>
+
+        <p>
+          Users are already very familiar with Youtube’s existing action bar, and it is functional, but many of them presented an opportunity for improvement.
+        </p>
+
+        <p>
+          There is a severe lack of consistency in animation and functionality of certain states between the buttons. A majority of the other buttons would also bring up modals when not necessary, interrupting the surrounding interface and making things feel clunky. On their own, these issues are all minor, but they end up being quite important considering how frequently users will interact with them.
+        </p>
+
+
+        <h3>Goals/Objectives</h3>
+
+        <p>
+          The main objective was to improve the usability of YouTube's microinteractions without introducing unnecessary complexity or significantly altering its established design language.
+        </p>
+
+        <p>
+          The project's success was defined by the following objectives:
+        </p>
+
+        <ul>
+          <li>
+            Reduce the number of steps required to complete common actions.
+          </li>
+
+          <li>
+            Minimize interruptions to the viewing experience by replacing modal windows with contextual dropdown menus.
+          </li>
+
+          <li>
+            Improve communication of interaction states through icon changes, animation, and visual emphasis.
+          </li>
+
+          <li>
+            Establish consistent animation timing and behavior across multiple interconnected interactions.
+          </li>
+
+          <li>
+            Develop a functional, responsive prototype that accurately reflects the documented interaction rules.
+          </li>
+        </ul>
+
+      </section>
+
+
+      <!-- PROCESS AND INSIGHTS -->
+
+      <section class="section">
+
+        <h2>Process and Insights</h2>
+
+
+        <!-- ALPHA -->
+
+        <h3>Alpha</h3>
+
+        <p>
+          The first stage of the process involved recreating the existing Youtube dislike button functionality. Rather than immediately jumping to coding the interaction, I first broke down the interaction to its fundamental components: triggers, rules, feedback, loops, and modes.
+        </p>
+
+        <p>
+          After receiving feedback on the description of these elements, I built a functional recreation of the interaction using HTML and CSS.
+        </p>
+
+
+        <!-- DESCRIPTION VISUALIZATIONS -->
+
+        <div class="visualizations">
+
+          <figure class="process_image">
+
+            <img
+              src="images/beta_description_visual.png"
+              alt="Beta interaction storyboard demonstrating the Like, Dislike, and More Options button states"
+              loading="lazy"
+            >
+
+            <figcaption>
+              Beta Description — Visualization of the proposed Like, Dislike, and More Options microinteractions.
+            </figcaption>
+
+          </figure>
+
+
+          <figure class="process_image">
+
+            <img
+              src="images/final_description_example.png"
+              alt="Final interaction storyboard demonstrating the Share, Save, and More Options dropdown menus"
+              loading="lazy"
+            >
+
+            <figcaption>
+              Final Description — Visualization of the proposed Share, Save, and More Options microinteractions.
+            </figcaption>
+
+          </figure>
+
+        </div>
+
+
+        <!-- BETA -->
+
+        <h3>Beta</h3>
+
+        <p>
+          During the Beta stage, I expanded the scope to include the Like, Dislike, and More Options buttons. Rather than simply recreating the existing functionality, I began introducing improvements to their visual feedback and behavior.
+        </p>
+
+        <p>
+          I established consistent animations with hover states and confetti for the icons to add more emphasis to a user’s action. For like and dislike specifically, I also added a de-emphasized state to whichever button was not being interacted with to bring more attention to its counterpart.
+        </p>
+
+        <p>
+          The increasing complexity of these interactions required bringing in Javascript to manage button states, animations, counter updates, and menu behavior.
+        </p>
+
+
+        <!-- FINAL -->
+
+        <h3>Final</h3>
+
+        <p>
+          For the final stage, I redirected my attention to the more complex interactions of Share, Save, and More Options. Unlike the previous interactions, these buttons required users to navigate additional interface elements and make further decisions after their initial activation.
+        </p>
+
+        <p>
+          Improvements to all of the interactions involved replacing unnecessary modal windows with dropdown menus anchored directly beneath their respective buttons. This approach was effective in reducing the disruption to the surrounding page. I also changed the save interaction to save to the Watch Later playlist by default, as it is the most common course of action, as opposed to making a user have to make another interaction.
+        </p>
+
+
+        <!-- ITERATION AND REFINEMENT -->
+
+        <h3>Iteration and Refinement</h3>
+
+        <p>
+          Throughout development, I repeatedly evaluated the prototype and refined its behavior based on observations of the working interactions and feedback received during the course.
+        </p>
+
+        <p>
+          One of the most significant refinements involved animation timing. An initial increase in animation duration made the interactions more noticeable but also caused the interface to feel sluggish. I subsequently standardized animations to 0.5 seconds, balancing visual clarity with responsiveness.
+        </p>
+
+        <p>
+          Additional refinements included restricting tooltips to their corresponding button hitboxes, implementing outside-click dismissal, improving menu typography and spacing, introducing rounded checkboxes, and ensuring that the pointer cursor appeared only over functional controls.
+        </p>
+
+      </section>
+
+
+      <!-- THE SOLUTIONS -->
+
+      <section class="section">
+
+        <h2>The Solutions</h2>
+
+        <p>
+          The final solution is a responsive, functional web prototype that recreates YouTube's video action bar while introducing redesigned Share, Save, and More Options interactions. The prototype maintains Youtube’s visual identity, with the redesign focusing on improving functionality of existing elements.
+        </p>
+
+
+        <!-- FINAL ICON STATES -->
+
+        <div class="solution_visual">
+
+          <div class="icon_comparison">
+
+            <h3>Share</h3>
+
+            <div class="icon_states">
+
+              <div class="state">
+                <div class="comparison_button">
+                  <img src="images/outline_share.png" alt="Outlined Share icon">
+                </div>
+
+                <span>Default</span>
+              </div>
+
+              <span class="state_arrow" aria-hidden="true">→</span>
+
+              <div class="state">
+                <div class="comparison_button">
+                  <img src="images/full_share.png" alt="Filled Share icon">
+                </div>
+
+                <span>Active</span>
+              </div>
+
+            </div>
+
+          </div>
+
+
+          <div class="icon_comparison">
+
+            <h3>Save</h3>
+
+            <div class="icon_states">
+
+              <div class="state">
+                <div class="comparison_button">
+                  <img src="images/outline_save.png" alt="Outlined Save icon">
+                </div>
+
+                <span>Default</span>
+              </div>
+
+              <span class="state_arrow" aria-hidden="true">→</span>
+
+              <div class="state">
+                <div class="comparison_button">
+                  <img src="images/full_save.png" alt="Filled Save icon">
+                </div>
+
+                <span>Active</span>
+              </div>
+
+            </div>
+
+          </div>
+
+
+          <div class="icon_comparison">
+
+            <h3>More Options</h3>
+
+            <div class="icon_states">
+
+              <div class="state">
+                <div class="comparison_button">
+                  <img src="images/outline_dots.png" alt="Outlined More Options icon">
+                </div>
+
+                <span>Default</span>
+              </div>
+
+              <span class="state_arrow" aria-hidden="true">→</span>
+
+              <div class="state">
+                <div class="comparison_button">
+                  <img src="images/full_dots.png" alt="Filled More Options icon">
+                </div>
+
+                <span>Active</span>
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+
+        <p>
+          Modals that would appear for all three interactions have been replaced with dropdown menus positioned beneath the respective button, to reduce disruption to the flow caused by users actions. All interactions have also been updated to follow the new animation conventions established over the course of the project, including icons filling in, increasing and decreasing in size upon click, and more. Both of these changes are a great help in terms of making things more consistent across all interactions, which lends to a smooth user experience.
+        </p>
+
+
+        <div class="prototype_link">
+
+          <a href="../final/build/index.html" target="_blank" rel="noopener">
+            View Final Prototype
+            <span aria-hidden="true">↗</span>
+          </a>
+
+        </div>
+
+      </section>
+
+
+      <!-- THE RESULTS -->
+
+      <section class="section">
+
+        <h2>The Results</h2>
+
+        <p>
+          The project successfully produced a functional prototype demonstrating improvements to three complex microinteractions while maintaining the familiarity of YouTube's existing interface.
+        </p>
+
+
+        <!-- KEY METRICS -->
+
+        <div class="results_grid">
+
+          <div class="result">
+
+            <span class="result_number">1</span>
+
+            <h3>Click to Save</h3>
+
+            <p>Watch Later</p>
+
+          </div>
+
+
+          <div class="result">
+
+            <span class="result_number">50%</span>
+
+            <h3>Shorter Transitions</h3>
+
+            <p>1.0s to 0.5s</p>
+
+          </div>
+
+
+          <div class="result">
+
+            <span class="result_number">3</span>
+
+            <h3>Redesigned Interactions</h3>
+
+            <p>Share, Save, More Options</p>
+
+          </div>
+
+        </div>
+
+
+        <p>
+          Several improvements can be measured directly through the behavior of the prototype:
+        </p>
+
+        <ul class="results_list">
+
+          <li>
+            <strong>One-click saving:</strong> Selecting Watch Later requires one initial action rather than opening a menu and manually selecting the playlist.
+          </li>
+
+          <li>
+            <strong>50% shorter menu transitions:</strong> Simultaneous crossfades reduced the complete transition duration from 1.0 seconds to 0.5 seconds.
+          </li>
+
+          <li>
+            <strong>Three redesigned complex microinteractions:</strong> Share, Save, and More Options operate within a unified interaction system.
+          </li>
+
+          <li>
+            <strong>Consistent animation timing:</strong> All primary animations were standardized to 0.5 seconds.
+          </li>
+
+          <li>
+            <strong>Reduced interface interruption:</strong> Share, Download, and Report are presented through contextual dropdown menus rather than modal windows.
+          </li>
+
+        </ul>
+
+        <p>
+          One of the most valuable lessons from this project was that effective microinteractions require a balance between visual expression and functional efficiency. Animations should communicate meaningful information without delaying the user's intended action. Similarly, additional visual feedback should reinforce the interface's purpose rather than introduce unnecessary distraction.
+        </p>
+
+        <p>
+          Moving forward, I would incorporate structured usability testing to compare the redesigned interactions directly against YouTube's existing interface. Measuring task completion times, error rates, and user preferences would provide further insight into the effectiveness of the proposed improvements.
+        </p>
+
+      </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+      <p>Nicholas Murray | IDM 241 | Fall 2026</p>
+
+    </footer>
+
+  </body>
+</html>
